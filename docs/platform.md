@@ -10,11 +10,11 @@ pacland (a Wayland compositor) is Linux only. The project started on **Arch Linu
 | Debian, Ubuntu or Fedora | | | **not tried** |
 | Alpine (musl) | | | **not tried** |
 
-`make test` runs without a display. `make headless` runs the compositor with a virtual output and the test driver (`tests/keyhelp.sh`, `tests/magnify.sh` and `tests/bardrag.sh`, which also need `grim`; `tests/bench.sh` and `tests/lag.sh` measure and check nothing); it was run on Arch only, with the pixman renderer, a virtual keyboard and no real screen, keyboard or GPU. The release check of principle 15 (a glibc distribution that is not Arch, and Alpine) has not been done for pacland; `../pacommon/tests/distros.sh` does it for pacommon. Whoever runs pacland somewhere else should add a row.
+`make test` runs without a display. `make headless` runs the compositor with a virtual output and the test driver (the scripts are listed in [Development](development.md#testing)); it was run on Arch only, with the pixman renderer, a virtual keyboard and no real screen, keyboard or GPU. The release check of principle 15 (a glibc distribution that is not Arch, and Alpine) has not been done for pacland; `../pacommon/tests/distros.sh` does it for pacommon. Whoever runs pacland somewhere else should add a row.
 
 ## What assumes Linux or a setup
 
-- **wlroots:** built on **pacwl 0.21** (`pacwl-0.21`), a fork of wlroots 0.21, installed in `/usr/local` (unstable API; the version is set once in the Makefile: `WLROOTS`, see [apis.md](../../pacommon/docs/apis.md)).
+- **wlroots:** built on **pacwl 0.21** (`pacwl-0.21`), a fork of wlroots 0.21, installed in `/usr/local` (unstable API; the version is set once in the Makefile: `WLROOTS`, see [apis.md](https://github.com/pedroac/pacommon/blob/main/docs/apis.md)).
 - **Linux APIs:** libinput and the wlroots session (VT switching with `ctrl+alt+F1..F12`), `/proc/self/exe` and `/proc/<pid>/stat` (`tiling.c`, `main.c`).
 - **System files:** `/usr/share/applications`, `/usr/share/icons` and `/usr/share/pixmaps` (window icons and the launcher), `/usr/share/wayland-sessions/pacland.desktop` (installed).
 - **X11 programs:** through Xwayland, built in by default (`XWAYLAND=0` compiles it out): wlroots built with Xwayland, the `xcb`, `xcb-icccm` and `xcb-ewmh` headers to build, the `Xwayland` program to run. See [decisions.md](decisions.md) for what was and was not tried.
@@ -23,8 +23,8 @@ pacland (a Wayland compositor) is Linux only. The project started on **Arch Linu
 
 ## Size
 
-Built on Arch Linux with GCC 16.2.1 and the default options: **141,528 bytes** (`-Os`, stripped,
-`--gc-sections`). The resident memory of an idle compositor was not measured here.
+Built on Arch Linux with GCC 16.2.1 and the default options: **227,816 bytes** (222 KiB) (`-Os`, stripped,
+`--gc-sections`), measured 2026-12-05. The resident memory of an idle compositor was not measured here.
 
 ## Known limits
 
