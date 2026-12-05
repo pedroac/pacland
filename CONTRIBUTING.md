@@ -3,8 +3,8 @@
 Thank you for looking. pacland is small, open and meant to be changed. Contributions, forks and
 alternatives are all welcome.
 
-The rules for every pac tool are in [../pacommon/CONTRIBUTING.md](../pacommon/CONTRIBUTING.md), and what the
-tools must be is in [../pacommon/PRINCIPLES.md](../pacommon/PRINCIPLES.md). In short:
+The rules for every pac tool are in [pacommon/CONTRIBUTING.md](https://github.com/pedroac/pacommon/blob/main/CONTRIBUTING.md), and what the
+tools must be is in [pacommon/PRINCIPLES.md](https://github.com/pedroac/pacommon/blob/main/PRINCIPLES.md). In short:
 
 - One fix or one feature per change, with a test, and the README, the example `pacland.conf` and `docs/`
   kept true. A change that breaks a principle says why in `docs/decisions.md`.
