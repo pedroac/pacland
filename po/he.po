@@ -1,0 +1,550 @@
+# Hebrew translation of pacland.
+# Copyright (C) 2026 the pacland authors
+# This file is distributed under the same license as the pacland package.
+# Machine-written: please review with a native speaker.
+msgid ""
+msgstr ""
+"Project-Id-Version: pacland 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 22:21+0000\n"
+"PO-Revision-Date: 2026-12-02 00:00+0000\n"
+"Last-Translator: machine translation, not reviewed\n"
+"Language-Team: Hebrew\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/actions.c:100
+msgid "No terminal found to show the shortcuts; run \"pacland --keys\""
+msgstr "לא נמצא מסוף להצגת הקיצורים; הריצו \"pacland --keys\""
+
+#: src/actions.c:147
+#, c-format
+msgid "%d×%d (made smaller to fit the screen)"
+msgstr "%d×%d (הוקטן כדי להתאים למסך)"
+
+#: src/actions.c:178
+msgid "No terminal found; set \"terminal\" in the configuration"
+msgstr "לא נמצא מסוף; הגדירו \"terminal\" בהגדרות"
+
+#: src/actions.c:184
+msgid "No launcher found; set \"launcher\" in the configuration"
+msgstr "לא נמצא מפעיל; הגדירו \"launcher\" בהגדרות"
+
+#: src/actions.c:190
+msgid "No browser found; set \"browser\" in the configuration"
+msgstr "לא נמצא דפדפן; הגדירו \"browser\" בהגדרות"
+
+#: src/actions.c:200
+msgid "No file manager found; set \"filemanager\" in the configuration"
+msgstr "לא נמצא מנהל קבצים; הגדירו \"filemanager\" בהגדרות"
+
+#: src/actions.c:206
+msgid "No screen locker found; set \"locker\" in the configuration"
+msgstr "לא נמצא נועל מסך; הגדירו \"locker\" בהגדרות"
+
+#: src/actions.c:218
+msgid "No way to shut down found; set \"shutdown\" in the configuration"
+msgstr "לא נמצאה דרך לכבות; הגדירו \"shutdown\" בהגדרות"
+
+#: src/actions.c:224
+msgid "No way to restart found; set \"restart\" in the configuration"
+msgstr "לא נמצאה דרך להפעיל מחדש; הגדירו \"restart\" בהגדרות"
+
+#: src/actions.c:230
+msgid ""
+"No notification history found; set \"notifications_history\" in the "
+"configuration"
+msgstr "לא נמצאה היסטוריית התראות; הגדירו \"notifications_history\" בהגדרות"
+
+#: src/actions.c:286
+msgid "Layout: floating windows"
+msgstr "פריסה: חלונות צפים"
+
+#: src/actions.c:287
+msgid "Layout: one window at a time"
+msgstr "פריסה: חלון אחד בכל פעם"
+
+#: src/actions.c:288
+msgid "Layout: tiled windows"
+msgstr "פריסה: חלונות מרוצפים"
+
+#: src/config.c:193
+msgid "left"
+msgstr "שמאלה"
+
+#: src/config.c:193
+msgid "right"
+msgstr "ימינה"
+
+#: src/config.c:193
+msgid "up"
+msgstr "למעלה"
+
+#: src/config.c:193
+msgid "down"
+msgstr "למטה"
+
+#: src/config.c:195
+msgid "tile"
+msgstr "מרוצף"
+
+#: src/config.c:195
+msgid "floating"
+msgstr "צף"
+
+#: src/config.c:195
+msgid "monocle"
+msgstr "אחד בכל פעם"
+
+#: src/config.c:195 src/config.c:1130 src/config.c:1132
+msgid "previous"
+msgstr "הקודם"
+
+#: src/config.c:195
+msgid "toggle"
+msgstr "החלף מצב"
+
+#: src/config.c:440
+msgid "Landscape"
+msgstr "לרוחב"
+
+#: src/config.c:441
+msgid "Portrait"
+msgstr "לאורך"
+
+#: src/config.c:442
+msgid "Square"
+msgstr "ריבוע"
+
+#: src/config.c:1115
+#, c-format
+msgid "Nothing (the key is swallowed)"
+msgstr "כלום (המקש נבלע)"
+
+#: src/config.c:1116
+#, c-format
+msgid "Run: %s"
+msgstr "הרץ: %s"
+
+#: src/config.c:1117
+#, c-format
+msgid "Open a terminal"
+msgstr "פתח מסוף"
+
+#: src/config.c:1118
+#, c-format
+msgid "Open the launcher"
+msgstr "פתח את המפעיל"
+
+#: src/config.c:1119
+#, c-format
+msgid "Open the web browser"
+msgstr "פתח את דפדפן הרשת"
+
+#: src/config.c:1120
+#, c-format
+msgid "Open the file manager in the home folder"
+msgstr "פתח את מנהל הקבצים בתיקיית הבית"
+
+#: src/config.c:1121
+#, c-format
+msgid "Lock the screen"
+msgstr "נעילת המסך"
+
+#: src/config.c:1122
+#, c-format
+msgid "Log out"
+msgstr "התנתק"
+
+#: src/config.c:1123
+#, c-format
+msgid "Shut down the computer"
+msgstr "כבה את המחשב"
+
+#: src/config.c:1124
+#, c-format
+msgid "Restart the computer"
+msgstr "הפעל מחדש את המחשב"
+
+#: src/config.c:1125
+#, c-format
+msgid "Show the notifications that went away"
+msgstr "הצג את ההתראות שנעלמו"
+
+#: src/config.c:1126
+#, c-format
+msgid "Show these shortcuts"
+msgstr "הצג את הקיצורים האלה"
+
+#: src/config.c:1128
+#, c-format
+msgid "Focus the window %s"
+msgstr "העבר מיקוד לחלון %s"
+
+#: src/config.c:1128
+#, c-format
+msgid "Focus the window to the %s"
+msgstr "העבר מיקוד לחלון %s"
+
+#: src/config.c:1129
+msgid "above"
+msgstr "מעל"
+
+#: src/config.c:1129
+msgid "below"
+msgstr "מתחת"
+
+#: src/config.c:1130
+#, c-format
+msgid "Focus the %s window"
+msgstr "העבר מיקוד לחלון %s"
+
+#: src/config.c:1130 src/config.c:1132
+msgid "next"
+msgstr "הבא"
+
+#: src/config.c:1132
+#, c-format
+msgid "Swap the window with the %s one"
+msgstr "החלף את החלון עם %s"
+
+#: src/config.c:1133
+#, c-format
+msgid "Swap the window with the first one"
+msgstr "החלף את החלון עם הראשון"
+
+#: src/config.c:1135
+#, c-format
+msgid "Show all workspaces"
+msgstr "הצג את כל סביבות העבודה"
+
+#: src/config.c:1136
+#, c-format
+msgid "Show the next workspace"
+msgstr "הצג את סביבת העבודה הבאה"
+
+#: src/config.c:1137
+#, c-format
+msgid "Show the previous workspace"
+msgstr "הצג את סביבת העבודה הקודמת"
+
+#: src/config.c:1138
+#, c-format
+msgid "Go back to the workspaces shown before"
+msgstr "חזור לסביבות העבודה שהוצגו קודם"
+
+#: src/config.c:1139
+#, c-format
+msgid "Show workspace %d"
+msgstr "הצג את סביבת העבודה %d"
+
+#: src/config.c:1141
+#, c-format
+msgid "Show or hide workspace %d as well"
+msgstr "הצג או הסתר גם את סביבת העבודה %d"
+
+#: src/config.c:1143
+#, c-format
+msgid "Put the window on all workspaces"
+msgstr "הצב את החלון בכל סביבות העבודה"
+
+#: src/config.c:1144
+#, c-format
+msgid "Move the window to the next workspace"
+msgstr "העבר את החלון לסביבת העבודה הבאה"
+
+#: src/config.c:1145
+#, c-format
+msgid "Move the window to the previous workspace"
+msgstr "העבר את החלון לסביבת העבודה הקודמת"
+
+#: src/config.c:1146
+#, c-format
+msgid "Move the window to workspace %d"
+msgstr "העבר את החלון לסביבת העבודה %d"
+
+#: src/config.c:1148
+#, c-format
+msgid "Add or remove workspace %d from the window"
+msgstr "הוסף או הסר את סביבת העבודה %d מהחלון"
+
+#: src/config.c:1149
+#, c-format
+msgid "Close the window"
+msgstr "סגור את החלון"
+
+#: src/config.c:1151
+#, c-format
+msgid "Back to the previous layout"
+msgstr "חזור לפריסה הקודמת"
+
+#: src/config.c:1152
+#, c-format
+msgid "Toggle between tiled and floating layout"
+msgstr "החלף בין פריסה מרוצפת לצפה"
+
+#: src/config.c:1153
+#, c-format
+msgid "Layout: %s"
+msgstr "פריסה: %s"
+
+#: src/config.c:1155
+#, c-format
+msgid "Toggle floating for the window"
+msgstr "החלף צפה עבור החלון"
+
+#: src/config.c:1156
+#, c-format
+msgid "Toggle fullscreen"
+msgstr "החלף מסך מלא"
+
+#: src/config.c:1157
+#, c-format
+msgid "Resize the floating window to the next preset size"
+msgstr "שינוי גודל החלון הצף לגודל המוגדר מראש הבא"
+
+#: src/config.c:1158
+#, c-format
+msgid "Move the window %s"
+msgstr "הזז את החלון %s"
+
+#: src/config.c:1159
+#, c-format
+msgid "Resize the window %s"
+msgstr "שנה את גודל החלון %s"
+
+#: src/config.c:1160
+#, c-format
+msgid "Focus the monitor to the %s"
+msgstr "העבר מיקוד למסך %s"
+
+#: src/config.c:1161
+#, c-format
+msgid "Move the window to the monitor to the %s"
+msgstr "העבר את החלון למסך %s"
+
+#: src/config.c:1162
+#, c-format
+msgid "Reload the configuration"
+msgstr "טען מחדש את ההגדרות"
+
+#: src/config.c:1163
+#, c-format
+msgid "Quit"
+msgstr "יציאה"
+
+#: src/config.c:1164
+#, c-format
+msgid "Switch to virtual terminal %d"
+msgstr "עבור למסוף וירטואלי %d"
+
+#: src/config.c:1165
+#, c-format
+msgid "Send the key: %s"
+msgstr "שלח את המקש: %s"
+
+#: src/config.c:1166
+#, c-format
+msgid "Magnifier: %s"
+msgstr "זכוכית מגדלת: %s"
+
+#: src/config.c:1166
+msgid "zoom in"
+msgstr "הגדל"
+
+#: src/config.c:1166
+msgid "zoom out"
+msgstr "הקטן"
+
+#: src/config.c:1166
+msgid "off"
+msgstr "כבויה"
+
+#: src/config.c:1167
+#, c-format
+msgid "Drag to move the window"
+msgstr "גררו כדי להזיז את החלון"
+
+#: src/config.c:1168
+#, c-format
+msgid "Drag to resize the window"
+msgstr "גררו כדי לשנות את גודל החלון"
+
+#: src/config.c:1169
+#, c-format
+msgid "Drag to rearrange tiled windows"
+msgstr "גררו כדי לסדר מחדש חלונות מרוצפים"
+
+#: src/config.c:1175 src/config.c:1211
+msgid "Hardware keys"
+msgstr "מקשי חומרה"
+
+#: src/config.c:1177 src/config.c:1211
+msgid "Programs"
+msgstr "תוכנות"
+
+#: src/config.c:1180 src/config.c:1211
+msgid "Windows"
+msgstr "חלונות"
+
+#: src/config.c:1181 src/config.c:1211
+msgid "Layout"
+msgstr "פריסה"
+
+#: src/config.c:1183 src/config.c:1211
+msgid "Workspaces"
+msgstr "סביבות עבודה"
+
+#: src/config.c:1184 src/config.c:1211
+msgid "Monitors"
+msgstr "מסכים"
+
+#: src/config.c:1185 src/config.c:1211
+msgid "Session"
+msgstr "הפעלה"
+
+#: src/config.c:1212
+#, c-format
+msgid "Shortcuts in effect (%s is the modifier key)\n"
+msgstr "קיצורים בתוקף (%s הוא מקש השינוי)\n"
+
+#: src/input.c:1327
+msgid "Invalid xkb settings; using the default keyboard layout"
+msgstr "הגדרות xkb לא תקינות; משתמשים בפריסת המקלדת המוגדרת כברירת מחדל"
+
+#: src/main.c:20
+msgid ""
+"Usage: pacland [options]\n"
+"  -c, --config FILE   read only FILE as the configuration\n"
+"  -m MOD              the modifier key: super, alt, ctrl or shift\n"
+"  -s COMMAND          also run COMMAND at startup (it gets SIGTERM at exit)\n"
+"  -t, --check         check the configuration, print every problem and exit\n"
+"      --config-path   print the configuration files looked for, and which "
+"exist, and exit\n"
+"      --keys          print the key bindings in effect and exit\n"
+"  -v                  print the version\n"
+"  -h                  this help\n"
+msgstr ""
+"שימוש: pacland [אפשרויות]\n"
+"  -c, --config קובץ  קורא רק את הקובץ כהגדרות\n"
+"  -m MOD              מקש השינוי: super, alt, ctrl או shift\n"
+"  -s פקודה            מריץ גם את הפקודה בהפעלה (היא מקבלת SIGTERM ביציאה)\n"
+"  -t, --check         בודק את ההגדרות, מדפיס כל בעיה ויוצא\n"
+"      --config-path   מדפיס את קובצי ההגדרות שחיפשו ואילו קיימים, ויוצא\n"
+"      --keys          מדפיס את קישורי המקשים בתוקף ויוצא\n"
+"  -v                  מדפיס את הגרסה\n"
+"  -h                  עזרה זו\n"
+
+#: src/main.c:33 src/main.c:34 src/main.c:35
+msgid "error"
+msgstr "שגיאה"
+
+#: src/main.c:33 src/main.c:34 src/main.c:35
+msgid "warning"
+msgstr "אזהרה"
+
+#: src/main.c:40 src/main.c:46
+msgid "found"
+msgstr "נמצא"
+
+#: src/main.c:40 src/main.c:46
+msgid "missing"
+msgstr "חסר"
+
+#: src/main.c:75
+#, c-format
+msgid "pacland: -m needs super, alt, ctrl or shift\n"
+msgstr "pacland: ‎-m דורש super, alt, ctrl או shift\n"
+
+#: src/main.c:104
+#, c-format
+msgid ""
+"pacland: running inside another Wayland session: using Alt as the modifier "
+"(set mod or use -m to change)\n"
+msgstr ""
+"pacland: רץ בתוך הפעלת Wayland אחרת: משתמשים ב-Alt כמקש השינוי (הגדירו mod "
+"או השתמשו ב-m- כדי לשנות)\n"
+
+#: src/main.c:107
+#, c-format
+msgid "pacland: cannot use the language \"%s\"\n"
+msgstr "pacland: לא ניתן להשתמש בשפה \"%s\"\n"
+
+#: src/output.c:122
+msgid "The magnifier does not work on a rotated monitor"
+msgstr "הזכוכית המגדלת לא עובדת על מסך מסובב"
+
+#: src/output.c:138
+msgid "Magnifier off"
+msgstr "הזכוכית המגדלת כבויה"
+
+#: src/output.c:139
+#, c-format
+msgid "Magnifier: %.1f times"
+msgstr "זכוכית מגדלת: פי %.1f"
+
+#: src/server.c:213
+msgid "pacland: reload failed, keeping the old configuration"
+msgstr "pacland: הטעינה מחדש נכשלה, ההגדרות הישנות נשמרות"
+
+#: src/server.c:220
+msgid "pacland: configuration"
+msgstr "pacland: הגדרות"
+
+#: src/server.c:221
+msgid "Configuration reloaded"
+msgstr "ההגדרות נטענו מחדש"
+
+#: src/server.c:468
+msgid "pacland: configuration problems"
+msgstr "pacland: בעיות בהגדרות"
+
+#: pacommon/src/config_file.c:83
+#, c-format
+msgid "%s: %s: cannot be read: %s\n"
+msgstr "%s: %s: לא ניתן לקריאה: %s\n"
+
+#: pacommon/src/config_file.c:88
+msgid "not a regular file"
+msgstr "אינו קובץ רגיל"
+
+#: pacommon/src/config_file.c:89
+msgid "too large"
+msgstr "גדול מדי"
+
+#: pacommon/src/config_file.c:92
+msgid "cannot be read"
+msgstr "לא ניתן לקריאה"
+
+#: pacommon/src/config_file.c:93
+#, c-format
+msgid "%s: %s: %s, ignored\n"
+msgstr "%s: %s: %s, מתעלם\n"
+
+#: pacommon/src/config_file.c:105
+#, c-format
+msgid "%s: %s:%d: line too long, ignored\n"
+msgstr "%s: %s:%d: שורה ארוכה מדי, מתעלם\n"
+
+#: pacommon/src/config_file.c:106
+#, c-format
+msgid "%s: %s:%d: line has a NUL byte, ignored\n"
+msgstr "%s: %s:%d: בשורה יש בייט NUL, מתעלם\n"
+
+#: pacommon/src/config_file.c:118
+#, c-format
+msgid "%s: %s:%d: expected \"key = value\"\n"
+msgstr "%s: %s:%d: צפוי \"מפתח = ערך\"\n"
+
+#: pacommon/src/config_file.c:126
+#, c-format
+msgid "%s: %s:%d: ignoring \"%s = %s\"\n"
+msgstr "%s: %s:%d: מתעלם מ-\"%s = %s\"\n"
+
+#: pacommon/src/config_file.c:132
+#, c-format
+msgid "%s: %s: too large, the rest is ignored\n"
+msgstr "%s: %s: גדול מדי, השאר ייתעלם\n"

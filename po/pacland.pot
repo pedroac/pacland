@@ -1,0 +1,540 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR the pacland authors
+# This file is distributed under the same license as the pacland package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: pacland 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 22:21+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/actions.c:100
+msgid "No terminal found to show the shortcuts; run \"pacland --keys\""
+msgstr ""
+
+#: src/actions.c:147
+#, c-format
+msgid "%d×%d (made smaller to fit the screen)"
+msgstr ""
+
+#: src/actions.c:178
+msgid "No terminal found; set \"terminal\" in the configuration"
+msgstr ""
+
+#: src/actions.c:184
+msgid "No launcher found; set \"launcher\" in the configuration"
+msgstr ""
+
+#: src/actions.c:190
+msgid "No browser found; set \"browser\" in the configuration"
+msgstr ""
+
+#: src/actions.c:200
+msgid "No file manager found; set \"filemanager\" in the configuration"
+msgstr ""
+
+#: src/actions.c:206
+msgid "No screen locker found; set \"locker\" in the configuration"
+msgstr ""
+
+#: src/actions.c:218
+msgid "No way to shut down found; set \"shutdown\" in the configuration"
+msgstr ""
+
+#: src/actions.c:224
+msgid "No way to restart found; set \"restart\" in the configuration"
+msgstr ""
+
+#: src/actions.c:230
+msgid ""
+"No notification history found; set \"notifications_history\" in the "
+"configuration"
+msgstr ""
+
+#: src/actions.c:286
+msgid "Layout: floating windows"
+msgstr ""
+
+#: src/actions.c:287
+msgid "Layout: one window at a time"
+msgstr ""
+
+#: src/actions.c:288
+msgid "Layout: tiled windows"
+msgstr ""
+
+#: src/config.c:193
+msgid "left"
+msgstr ""
+
+#: src/config.c:193
+msgid "right"
+msgstr ""
+
+#: src/config.c:193
+msgid "up"
+msgstr ""
+
+#: src/config.c:193
+msgid "down"
+msgstr ""
+
+#: src/config.c:195
+msgid "tile"
+msgstr ""
+
+#: src/config.c:195
+msgid "floating"
+msgstr ""
+
+#: src/config.c:195
+msgid "monocle"
+msgstr ""
+
+#: src/config.c:195 src/config.c:1130 src/config.c:1132
+msgid "previous"
+msgstr ""
+
+#: src/config.c:195
+msgid "toggle"
+msgstr ""
+
+#: src/config.c:440
+msgid "Landscape"
+msgstr ""
+
+#: src/config.c:441
+msgid "Portrait"
+msgstr ""
+
+#: src/config.c:442
+msgid "Square"
+msgstr ""
+
+#: src/config.c:1115
+#, c-format
+msgid "Nothing (the key is swallowed)"
+msgstr ""
+
+#: src/config.c:1116
+#, c-format
+msgid "Run: %s"
+msgstr ""
+
+#: src/config.c:1117
+#, c-format
+msgid "Open a terminal"
+msgstr ""
+
+#: src/config.c:1118
+#, c-format
+msgid "Open the launcher"
+msgstr ""
+
+#: src/config.c:1119
+#, c-format
+msgid "Open the web browser"
+msgstr ""
+
+#: src/config.c:1120
+#, c-format
+msgid "Open the file manager in the home folder"
+msgstr ""
+
+#: src/config.c:1121
+#, c-format
+msgid "Lock the screen"
+msgstr ""
+
+#: src/config.c:1122
+#, c-format
+msgid "Log out"
+msgstr ""
+
+#: src/config.c:1123
+#, c-format
+msgid "Shut down the computer"
+msgstr ""
+
+#: src/config.c:1124
+#, c-format
+msgid "Restart the computer"
+msgstr ""
+
+#: src/config.c:1125
+#, c-format
+msgid "Show the notifications that went away"
+msgstr ""
+
+#: src/config.c:1126
+#, c-format
+msgid "Show these shortcuts"
+msgstr ""
+
+#: src/config.c:1128
+#, c-format
+msgid "Focus the window %s"
+msgstr ""
+
+#: src/config.c:1128
+#, c-format
+msgid "Focus the window to the %s"
+msgstr ""
+
+#: src/config.c:1129
+msgid "above"
+msgstr ""
+
+#: src/config.c:1129
+msgid "below"
+msgstr ""
+
+#: src/config.c:1130
+#, c-format
+msgid "Focus the %s window"
+msgstr ""
+
+#: src/config.c:1130 src/config.c:1132
+msgid "next"
+msgstr ""
+
+#: src/config.c:1132
+#, c-format
+msgid "Swap the window with the %s one"
+msgstr ""
+
+#: src/config.c:1133
+#, c-format
+msgid "Swap the window with the first one"
+msgstr ""
+
+#: src/config.c:1135
+#, c-format
+msgid "Show all workspaces"
+msgstr ""
+
+#: src/config.c:1136
+#, c-format
+msgid "Show the next workspace"
+msgstr ""
+
+#: src/config.c:1137
+#, c-format
+msgid "Show the previous workspace"
+msgstr ""
+
+#: src/config.c:1138
+#, c-format
+msgid "Go back to the workspaces shown before"
+msgstr ""
+
+#: src/config.c:1139
+#, c-format
+msgid "Show workspace %d"
+msgstr ""
+
+#: src/config.c:1141
+#, c-format
+msgid "Show or hide workspace %d as well"
+msgstr ""
+
+#: src/config.c:1143
+#, c-format
+msgid "Put the window on all workspaces"
+msgstr ""
+
+#: src/config.c:1144
+#, c-format
+msgid "Move the window to the next workspace"
+msgstr ""
+
+#: src/config.c:1145
+#, c-format
+msgid "Move the window to the previous workspace"
+msgstr ""
+
+#: src/config.c:1146
+#, c-format
+msgid "Move the window to workspace %d"
+msgstr ""
+
+#: src/config.c:1148
+#, c-format
+msgid "Add or remove workspace %d from the window"
+msgstr ""
+
+#: src/config.c:1149
+#, c-format
+msgid "Close the window"
+msgstr ""
+
+#: src/config.c:1151
+#, c-format
+msgid "Back to the previous layout"
+msgstr ""
+
+#: src/config.c:1152
+#, c-format
+msgid "Toggle between tiled and floating layout"
+msgstr ""
+
+#: src/config.c:1153
+#, c-format
+msgid "Layout: %s"
+msgstr ""
+
+#: src/config.c:1155
+#, c-format
+msgid "Toggle floating for the window"
+msgstr ""
+
+#: src/config.c:1156
+#, c-format
+msgid "Toggle fullscreen"
+msgstr ""
+
+#: src/config.c:1157
+#, c-format
+msgid "Resize the floating window to the next preset size"
+msgstr ""
+
+#: src/config.c:1158
+#, c-format
+msgid "Move the window %s"
+msgstr ""
+
+#: src/config.c:1159
+#, c-format
+msgid "Resize the window %s"
+msgstr ""
+
+#: src/config.c:1160
+#, c-format
+msgid "Focus the monitor to the %s"
+msgstr ""
+
+#: src/config.c:1161
+#, c-format
+msgid "Move the window to the monitor to the %s"
+msgstr ""
+
+#: src/config.c:1162
+#, c-format
+msgid "Reload the configuration"
+msgstr ""
+
+#: src/config.c:1163
+#, c-format
+msgid "Quit"
+msgstr ""
+
+#: src/config.c:1164
+#, c-format
+msgid "Switch to virtual terminal %d"
+msgstr ""
+
+#: src/config.c:1165
+#, c-format
+msgid "Send the key: %s"
+msgstr ""
+
+#: src/config.c:1166
+#, c-format
+msgid "Magnifier: %s"
+msgstr ""
+
+#: src/config.c:1166
+msgid "zoom in"
+msgstr ""
+
+#: src/config.c:1166
+msgid "zoom out"
+msgstr ""
+
+#: src/config.c:1166
+msgid "off"
+msgstr ""
+
+#: src/config.c:1167
+#, c-format
+msgid "Drag to move the window"
+msgstr ""
+
+#: src/config.c:1168
+#, c-format
+msgid "Drag to resize the window"
+msgstr ""
+
+#: src/config.c:1169
+#, c-format
+msgid "Drag to rearrange tiled windows"
+msgstr ""
+
+#: src/config.c:1175 src/config.c:1211
+msgid "Hardware keys"
+msgstr ""
+
+#: src/config.c:1177 src/config.c:1211
+msgid "Programs"
+msgstr ""
+
+#: src/config.c:1180 src/config.c:1211
+msgid "Windows"
+msgstr ""
+
+#: src/config.c:1181 src/config.c:1211
+msgid "Layout"
+msgstr ""
+
+#: src/config.c:1183 src/config.c:1211
+msgid "Workspaces"
+msgstr ""
+
+#: src/config.c:1184 src/config.c:1211
+msgid "Monitors"
+msgstr ""
+
+#: src/config.c:1185 src/config.c:1211
+msgid "Session"
+msgstr ""
+
+#: src/config.c:1212
+#, c-format
+msgid "Shortcuts in effect (%s is the modifier key)\n"
+msgstr ""
+
+#: src/input.c:1327
+msgid "Invalid xkb settings; using the default keyboard layout"
+msgstr ""
+
+#: src/main.c:20
+msgid ""
+"Usage: pacland [options]\n"
+"  -c, --config FILE   read only FILE as the configuration\n"
+"  -m MOD              the modifier key: super, alt, ctrl or shift\n"
+"  -s COMMAND          also run COMMAND at startup (it gets SIGTERM at exit)\n"
+"  -t, --check         check the configuration, print every problem and exit\n"
+"      --config-path   print the configuration files looked for, and which "
+"exist, and exit\n"
+"      --keys          print the key bindings in effect and exit\n"
+"  -v                  print the version\n"
+"  -h                  this help\n"
+msgstr ""
+
+#: src/main.c:33 src/main.c:34 src/main.c:35
+msgid "error"
+msgstr ""
+
+#: src/main.c:33 src/main.c:34 src/main.c:35
+msgid "warning"
+msgstr ""
+
+#: src/main.c:40 src/main.c:46
+msgid "found"
+msgstr ""
+
+#: src/main.c:40 src/main.c:46
+msgid "missing"
+msgstr ""
+
+#: src/main.c:75
+#, c-format
+msgid "pacland: -m needs super, alt, ctrl or shift\n"
+msgstr ""
+
+#: src/main.c:104
+#, c-format
+msgid ""
+"pacland: running inside another Wayland session: using Alt as the modifier "
+"(set mod or use -m to change)\n"
+msgstr ""
+
+#: src/main.c:107
+#, c-format
+msgid "pacland: cannot use the language \"%s\"\n"
+msgstr ""
+
+#: src/output.c:122
+msgid "The magnifier does not work on a rotated monitor"
+msgstr ""
+
+#: src/output.c:138
+msgid "Magnifier off"
+msgstr ""
+
+#: src/output.c:139
+#, c-format
+msgid "Magnifier: %.1f times"
+msgstr ""
+
+#: src/server.c:213
+msgid "pacland: reload failed, keeping the old configuration"
+msgstr ""
+
+#: src/server.c:220
+msgid "pacland: configuration"
+msgstr ""
+
+#: src/server.c:221
+msgid "Configuration reloaded"
+msgstr ""
+
+#: src/server.c:468
+msgid "pacland: configuration problems"
+msgstr ""
+
+#: pacommon/src/config_file.c:83
+#, c-format
+msgid "%s: %s: cannot be read: %s\n"
+msgstr ""
+
+#: pacommon/src/config_file.c:88
+msgid "not a regular file"
+msgstr ""
+
+#: pacommon/src/config_file.c:89
+msgid "too large"
+msgstr ""
+
+#: pacommon/src/config_file.c:92
+msgid "cannot be read"
+msgstr ""
+
+#: pacommon/src/config_file.c:93
+#, c-format
+msgid "%s: %s: %s, ignored\n"
+msgstr ""
+
+#: pacommon/src/config_file.c:105
+#, c-format
+msgid "%s: %s:%d: line too long, ignored\n"
+msgstr ""
+
+#: pacommon/src/config_file.c:106
+#, c-format
+msgid "%s: %s:%d: line has a NUL byte, ignored\n"
+msgstr ""
+
+#: pacommon/src/config_file.c:118
+#, c-format
+msgid "%s: %s:%d: expected \"key = value\"\n"
+msgstr ""
+
+#: pacommon/src/config_file.c:126
+#, c-format
+msgid "%s: %s:%d: ignoring \"%s = %s\"\n"
+msgstr ""
+
+#: pacommon/src/config_file.c:132
+#, c-format
+msgid "%s: %s: too large, the rest is ignored\n"
+msgstr ""

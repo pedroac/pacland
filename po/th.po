@@ -1,0 +1,550 @@
+# Thai translation of pacland.
+# Copyright (C) 2026 the pacland authors
+# This file is distributed under the same license as the pacland package.
+# Machine-written: please review with a native speaker.
+msgid ""
+msgstr ""
+"Project-Id-Version: pacland 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 22:21+0000\n"
+"PO-Revision-Date: 2026-12-02 00:00+0000\n"
+"Last-Translator: machine translation, not reviewed\n"
+"Language-Team: Thai\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/actions.c:100
+msgid "No terminal found to show the shortcuts; run \"pacland --keys\""
+msgstr "ไม่พบเทอร์มินัลสำหรับแสดงทางลัด; รัน \"pacland --keys\""
+
+#: src/actions.c:147
+#, c-format
+msgid "%d×%d (made smaller to fit the screen)"
+msgstr "%d×%d (ย่อให้พอดีกับหน้าจอ)"
+
+#: src/actions.c:178
+msgid "No terminal found; set \"terminal\" in the configuration"
+msgstr "ไม่พบเทอร์มินัล; ตั้งค่า \"terminal\" ในการตั้งค่า"
+
+#: src/actions.c:184
+msgid "No launcher found; set \"launcher\" in the configuration"
+msgstr "ไม่พบตัวเรียกใช้; ตั้งค่า \"launcher\" ในการตั้งค่า"
+
+#: src/actions.c:190
+msgid "No browser found; set \"browser\" in the configuration"
+msgstr "ไม่พบเบราว์เซอร์; ตั้งค่า \"browser\" ในการตั้งค่า"
+
+#: src/actions.c:200
+msgid "No file manager found; set \"filemanager\" in the configuration"
+msgstr "ไม่พบตัวจัดการไฟล์; ตั้งค่า \"filemanager\" ในการตั้งค่า"
+
+#: src/actions.c:206
+msgid "No screen locker found; set \"locker\" in the configuration"
+msgstr "ไม่พบตัวล็อกหน้าจอ; ตั้งค่า \"locker\" ในการตั้งค่า"
+
+#: src/actions.c:218
+msgid "No way to shut down found; set \"shutdown\" in the configuration"
+msgstr "ไม่พบวิธีปิดเครื่อง; ตั้งค่า \"shutdown\" ในการตั้งค่า"
+
+#: src/actions.c:224
+msgid "No way to restart found; set \"restart\" in the configuration"
+msgstr "ไม่พบวิธีรีสตาร์ท; ตั้งค่า \"restart\" ในการตั้งค่า"
+
+#: src/actions.c:230
+msgid ""
+"No notification history found; set \"notifications_history\" in the "
+"configuration"
+msgstr "ไม่พบประวัติการแจ้งเตือน; ตั้งค่า \"notifications_history\" ในการตั้งค่า"
+
+#: src/actions.c:286
+msgid "Layout: floating windows"
+msgstr "การจัดวาง: หน้าต่างแบบลอย"
+
+#: src/actions.c:287
+msgid "Layout: one window at a time"
+msgstr "การจัดวาง: ทีละหนึ่งหน้าต่าง"
+
+#: src/actions.c:288
+msgid "Layout: tiled windows"
+msgstr "การจัดวาง: หน้าต่างแบบเรียงต่อกัน"
+
+#: src/config.c:193
+msgid "left"
+msgstr "ซ้าย"
+
+#: src/config.c:193
+msgid "right"
+msgstr "ขวา"
+
+#: src/config.c:193
+msgid "up"
+msgstr "ขึ้น"
+
+#: src/config.c:193
+msgid "down"
+msgstr "ลง"
+
+#: src/config.c:195
+msgid "tile"
+msgstr "เรียงต่อกัน"
+
+#: src/config.c:195
+msgid "floating"
+msgstr "ลอย"
+
+#: src/config.c:195
+msgid "monocle"
+msgstr "ทีละหน้าต่าง"
+
+#: src/config.c:195 src/config.c:1130 src/config.c:1132
+msgid "previous"
+msgstr "ก่อนหน้า"
+
+#: src/config.c:195
+msgid "toggle"
+msgstr "สลับ"
+
+#: src/config.c:440
+msgid "Landscape"
+msgstr "แนวนอน"
+
+#: src/config.c:441
+msgid "Portrait"
+msgstr "แนวตั้ง"
+
+#: src/config.c:442
+msgid "Square"
+msgstr "สี่เหลี่ยมจัตุรัส"
+
+#: src/config.c:1115
+#, c-format
+msgid "Nothing (the key is swallowed)"
+msgstr "ไม่ทำอะไร (ปุ่มจะถูกกลืนไป)"
+
+#: src/config.c:1116
+#, c-format
+msgid "Run: %s"
+msgstr "เรียกใช้: %s"
+
+#: src/config.c:1117
+#, c-format
+msgid "Open a terminal"
+msgstr "เปิดเทอร์มินัล"
+
+#: src/config.c:1118
+#, c-format
+msgid "Open the launcher"
+msgstr "เปิดตัวเรียกใช้"
+
+#: src/config.c:1119
+#, c-format
+msgid "Open the web browser"
+msgstr "เปิดเว็บเบราว์เซอร์"
+
+#: src/config.c:1120
+#, c-format
+msgid "Open the file manager in the home folder"
+msgstr "เปิดตัวจัดการไฟล์ในโฟลเดอร์หลัก"
+
+#: src/config.c:1121
+#, c-format
+msgid "Lock the screen"
+msgstr "ล็อกหน้าจอ"
+
+#: src/config.c:1122
+#, c-format
+msgid "Log out"
+msgstr "ออกจากระบบ"
+
+#: src/config.c:1123
+#, c-format
+msgid "Shut down the computer"
+msgstr "ปิดเครื่องคอมพิวเตอร์"
+
+#: src/config.c:1124
+#, c-format
+msgid "Restart the computer"
+msgstr "รีสตาร์ทคอมพิวเตอร์"
+
+#: src/config.c:1125
+#, c-format
+msgid "Show the notifications that went away"
+msgstr "แสดงการแจ้งเตือนที่หายไป"
+
+#: src/config.c:1126
+#, c-format
+msgid "Show these shortcuts"
+msgstr "แสดงทางลัดเหล่านี้"
+
+#: src/config.c:1128
+#, c-format
+msgid "Focus the window %s"
+msgstr "โฟกัสหน้าต่างทาง%s"
+
+#: src/config.c:1128
+#, c-format
+msgid "Focus the window to the %s"
+msgstr "โฟกัสหน้าต่างทาง%s"
+
+#: src/config.c:1129
+msgid "above"
+msgstr "ด้านบน"
+
+#: src/config.c:1129
+msgid "below"
+msgstr "ด้านล่าง"
+
+#: src/config.c:1130
+#, c-format
+msgid "Focus the %s window"
+msgstr "โฟกัสหน้าต่าง%s"
+
+#: src/config.c:1130 src/config.c:1132
+msgid "next"
+msgstr "ถัดไป"
+
+#: src/config.c:1132
+#, c-format
+msgid "Swap the window with the %s one"
+msgstr "สลับหน้าต่างกับหน้าต่าง%s"
+
+#: src/config.c:1133
+#, c-format
+msgid "Swap the window with the first one"
+msgstr "สลับหน้าต่างกับหน้าต่างแรก"
+
+#: src/config.c:1135
+#, c-format
+msgid "Show all workspaces"
+msgstr "แสดงพื้นที่ทำงานทั้งหมด"
+
+#: src/config.c:1136
+#, c-format
+msgid "Show the next workspace"
+msgstr "แสดงพื้นที่ทำงานถัดไป"
+
+#: src/config.c:1137
+#, c-format
+msgid "Show the previous workspace"
+msgstr "แสดงพื้นที่ทำงานก่อนหน้า"
+
+#: src/config.c:1138
+#, c-format
+msgid "Go back to the workspaces shown before"
+msgstr "กลับไปยังพื้นที่ทำงานที่แสดงก่อนหน้านี้"
+
+#: src/config.c:1139
+#, c-format
+msgid "Show workspace %d"
+msgstr "แสดงพื้นที่ทำงาน %d"
+
+#: src/config.c:1141
+#, c-format
+msgid "Show or hide workspace %d as well"
+msgstr "แสดงหรือซ่อนพื้นที่ทำงาน %d ด้วย"
+
+#: src/config.c:1143
+#, c-format
+msgid "Put the window on all workspaces"
+msgstr "วางหน้าต่างบนพื้นที่ทำงานทั้งหมด"
+
+#: src/config.c:1144
+#, c-format
+msgid "Move the window to the next workspace"
+msgstr "ย้ายหน้าต่างไปพื้นที่ทำงานถัดไป"
+
+#: src/config.c:1145
+#, c-format
+msgid "Move the window to the previous workspace"
+msgstr "ย้ายหน้าต่างไปพื้นที่ทำงานก่อนหน้า"
+
+#: src/config.c:1146
+#, c-format
+msgid "Move the window to workspace %d"
+msgstr "ย้ายหน้าต่างไปพื้นที่ทำงาน %d"
+
+#: src/config.c:1148
+#, c-format
+msgid "Add or remove workspace %d from the window"
+msgstr "เพิ่มหรือเอาพื้นที่ทำงาน %d ออกจากหน้าต่าง"
+
+#: src/config.c:1149
+#, c-format
+msgid "Close the window"
+msgstr "ปิดหน้าต่าง"
+
+#: src/config.c:1151
+#, c-format
+msgid "Back to the previous layout"
+msgstr "กลับไปยังการจัดวางก่อนหน้า"
+
+#: src/config.c:1152
+#, c-format
+msgid "Toggle between tiled and floating layout"
+msgstr "สลับระหว่างการจัดวางแบบเรียงต่อกันและแบบลอย"
+
+#: src/config.c:1153
+#, c-format
+msgid "Layout: %s"
+msgstr "การจัดวาง: %s"
+
+#: src/config.c:1155
+#, c-format
+msgid "Toggle floating for the window"
+msgstr "สลับการลอยของหน้าต่าง"
+
+#: src/config.c:1156
+#, c-format
+msgid "Toggle fullscreen"
+msgstr "สลับเต็มหน้าจอ"
+
+#: src/config.c:1157
+#, c-format
+msgid "Resize the floating window to the next preset size"
+msgstr "ปรับหน้าต่างลอยเป็นขนาดที่ตั้งไว้ถัดไป"
+
+#: src/config.c:1158
+#, c-format
+msgid "Move the window %s"
+msgstr "ย้ายหน้าต่างไปทาง%s"
+
+#: src/config.c:1159
+#, c-format
+msgid "Resize the window %s"
+msgstr "ปรับขนาดหน้าต่างทาง%s"
+
+#: src/config.c:1160
+#, c-format
+msgid "Focus the monitor to the %s"
+msgstr "โฟกัสจอภาพทาง%s"
+
+#: src/config.c:1161
+#, c-format
+msgid "Move the window to the monitor to the %s"
+msgstr "ย้ายหน้าต่างไปจอภาพทาง%s"
+
+#: src/config.c:1162
+#, c-format
+msgid "Reload the configuration"
+msgstr "โหลดการตั้งค่าใหม่"
+
+#: src/config.c:1163
+#, c-format
+msgid "Quit"
+msgstr "ออก"
+
+#: src/config.c:1164
+#, c-format
+msgid "Switch to virtual terminal %d"
+msgstr "สลับไปเทอร์มินัลเสมือน %d"
+
+#: src/config.c:1165
+#, c-format
+msgid "Send the key: %s"
+msgstr "ส่งปุ่ม: %s"
+
+#: src/config.c:1166
+#, c-format
+msgid "Magnifier: %s"
+msgstr "แว่นขยาย: %s"
+
+#: src/config.c:1166
+msgid "zoom in"
+msgstr "ขยาย"
+
+#: src/config.c:1166
+msgid "zoom out"
+msgstr "ย่อ"
+
+#: src/config.c:1166
+msgid "off"
+msgstr "ปิด"
+
+#: src/config.c:1167
+#, c-format
+msgid "Drag to move the window"
+msgstr "ลากเพื่อย้ายหน้าต่าง"
+
+#: src/config.c:1168
+#, c-format
+msgid "Drag to resize the window"
+msgstr "ลากเพื่อปรับขนาดหน้าต่าง"
+
+#: src/config.c:1169
+#, c-format
+msgid "Drag to rearrange tiled windows"
+msgstr "ลากเพื่อจัดเรียงหน้าต่างที่เรียงต่อกันใหม่"
+
+#: src/config.c:1175 src/config.c:1211
+msgid "Hardware keys"
+msgstr "ปุ่มฮาร์ดแวร์"
+
+#: src/config.c:1177 src/config.c:1211
+msgid "Programs"
+msgstr "โปรแกรม"
+
+#: src/config.c:1180 src/config.c:1211
+msgid "Windows"
+msgstr "หน้าต่าง"
+
+#: src/config.c:1181 src/config.c:1211
+msgid "Layout"
+msgstr "การจัดวาง"
+
+#: src/config.c:1183 src/config.c:1211
+msgid "Workspaces"
+msgstr "พื้นที่ทำงาน"
+
+#: src/config.c:1184 src/config.c:1211
+msgid "Monitors"
+msgstr "จอภาพ"
+
+#: src/config.c:1185 src/config.c:1211
+msgid "Session"
+msgstr "เซสชัน"
+
+#: src/config.c:1212
+#, c-format
+msgid "Shortcuts in effect (%s is the modifier key)\n"
+msgstr "ทางลัดที่ใช้อยู่ (%s คือปุ่มตัวปรับแต่ง)\n"
+
+#: src/input.c:1327
+msgid "Invalid xkb settings; using the default keyboard layout"
+msgstr "การตั้งค่า xkb ไม่ถูกต้อง; ใช้รูปแบบแป้นพิมพ์เริ่มต้น"
+
+#: src/main.c:20
+msgid ""
+"Usage: pacland [options]\n"
+"  -c, --config FILE   read only FILE as the configuration\n"
+"  -m MOD              the modifier key: super, alt, ctrl or shift\n"
+"  -s COMMAND          also run COMMAND at startup (it gets SIGTERM at exit)\n"
+"  -t, --check         check the configuration, print every problem and exit\n"
+"      --config-path   print the configuration files looked for, and which "
+"exist, and exit\n"
+"      --keys          print the key bindings in effect and exit\n"
+"  -v                  print the version\n"
+"  -h                  this help\n"
+msgstr ""
+"วิธีใช้: pacland [ตัวเลือก]\n"
+"  -c, --config ไฟล์   อ่านเฉพาะไฟล์เป็นการตั้งค่า\n"
+"  -m MOD              ปุ่มตัวปรับแต่ง: super, alt, ctrl หรือ shift\n"
+"  -s คำสั่ง           รันคำสั่งด้วยเมื่อเริ่ม (จะได้รับ SIGTERM เมื่อออก)\n"
+"  -t, --check         ตรวจสอบการตั้งค่า พิมพ์ทุกปัญหา แล้วออก\n"
+"      --config-path   พิมพ์ไฟล์ตั้งค่าที่ค้นหาและไฟล์ที่มีอยู่ แล้วออก\n"
+"      --keys          พิมพ์การผูกปุ่มที่ใช้อยู่ แล้วออก\n"
+"  -v                  พิมพ์เวอร์ชัน\n"
+"  -h                  วิธีใช้นี้\n"
+
+#: src/main.c:33 src/main.c:34 src/main.c:35
+msgid "error"
+msgstr "ข้อผิดพลาด"
+
+#: src/main.c:33 src/main.c:34 src/main.c:35
+msgid "warning"
+msgstr "คำเตือน"
+
+#: src/main.c:40 src/main.c:46
+msgid "found"
+msgstr "พบ"
+
+#: src/main.c:40 src/main.c:46
+msgid "missing"
+msgstr "ไม่พบ"
+
+#: src/main.c:75
+#, c-format
+msgid "pacland: -m needs super, alt, ctrl or shift\n"
+msgstr "pacland: -m ต้องใช้ super, alt, ctrl หรือ shift\n"
+
+#: src/main.c:104
+#, c-format
+msgid ""
+"pacland: running inside another Wayland session: using Alt as the modifier "
+"(set mod or use -m to change)\n"
+msgstr ""
+"pacland: ทำงานอยู่ในเซสชัน Wayland อื่น: ใช้ Alt เป็นปุ่มตัวปรับแต่ง (ตั้งค่า mod หรือใช้ -m "
+"เพื่อเปลี่ยน)\n"
+
+#: src/main.c:107
+#, c-format
+msgid "pacland: cannot use the language \"%s\"\n"
+msgstr "pacland: ใช้ภาษา \"%s\" ไม่ได้\n"
+
+#: src/output.c:122
+msgid "The magnifier does not work on a rotated monitor"
+msgstr "แว่นขยายใช้ไม่ได้บนจอภาพที่หมุน"
+
+#: src/output.c:138
+msgid "Magnifier off"
+msgstr "ปิดแว่นขยาย"
+
+#: src/output.c:139
+#, c-format
+msgid "Magnifier: %.1f times"
+msgstr "แว่นขยาย: %.1f เท่า"
+
+#: src/server.c:213
+msgid "pacland: reload failed, keeping the old configuration"
+msgstr "pacland: โหลดใหม่ไม่สำเร็จ คงการตั้งค่าเดิมไว้"
+
+#: src/server.c:220
+msgid "pacland: configuration"
+msgstr "pacland: การตั้งค่า"
+
+#: src/server.c:221
+msgid "Configuration reloaded"
+msgstr "โหลดการตั้งค่าใหม่แล้ว"
+
+#: src/server.c:468
+msgid "pacland: configuration problems"
+msgstr "pacland: ปัญหาการตั้งค่า"
+
+#: pacommon/src/config_file.c:83
+#, c-format
+msgid "%s: %s: cannot be read: %s\n"
+msgstr "%s: %s: อ่านไม่ได้: %s\n"
+
+#: pacommon/src/config_file.c:88
+msgid "not a regular file"
+msgstr "ไม่ใช่ไฟล์ปกติ"
+
+#: pacommon/src/config_file.c:89
+msgid "too large"
+msgstr "ใหญ่เกินไป"
+
+#: pacommon/src/config_file.c:92
+msgid "cannot be read"
+msgstr "อ่านไม่ได้"
+
+#: pacommon/src/config_file.c:93
+#, c-format
+msgid "%s: %s: %s, ignored\n"
+msgstr "%s: %s: %s ข้ามไป\n"
+
+#: pacommon/src/config_file.c:105
+#, c-format
+msgid "%s: %s:%d: line too long, ignored\n"
+msgstr "%s: %s:%d: บรรทัดยาวเกินไป ข้ามไป\n"
+
+#: pacommon/src/config_file.c:106
+#, c-format
+msgid "%s: %s:%d: line has a NUL byte, ignored\n"
+msgstr "%s: %s:%d: บรรทัดมีไบต์ NUL ข้ามไป\n"
+
+#: pacommon/src/config_file.c:118
+#, c-format
+msgid "%s: %s:%d: expected \"key = value\"\n"
+msgstr "%s: %s:%d: คาดว่าจะเป็น \"คีย์ = ค่า\"\n"
+
+#: pacommon/src/config_file.c:126
+#, c-format
+msgid "%s: %s:%d: ignoring \"%s = %s\"\n"
+msgstr "%s: %s:%d: ข้าม \"%s = %s\"\n"
+
+#: pacommon/src/config_file.c:132
+#, c-format
+msgid "%s: %s: too large, the rest is ignored\n"
+msgstr "%s: %s: ใหญ่เกินไป ส่วนที่เหลือจะถูกข้าม\n"

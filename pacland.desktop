@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=pacland
+Comment=A small tiling Wayland compositor
+Exec=pacland
+Type=Application
+DesktopNames=pacland

@@ -1,0 +1,555 @@
+# Persian translation of pacland.
+# Copyright (C) 2026 the pacland authors
+# This file is distributed under the same license as the pacland package.
+# Machine-written: please review with a native speaker.
+msgid ""
+msgstr ""
+"Project-Id-Version: pacland 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 22:21+0000\n"
+"PO-Revision-Date: 2026-12-02 00:00+0000\n"
+"Last-Translator: machine translation, not reviewed\n"
+"Language-Team: Persian\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/actions.c:100
+msgid "No terminal found to show the shortcuts; run \"pacland --keys\""
+msgstr "ترمینالی برای نمایش میان‌برها پیدا نشد؛ \"pacland --keys\" را اجرا کنید"
+
+#: src/actions.c:147
+#, c-format
+msgid "%d×%d (made smaller to fit the screen)"
+msgstr "%d×%d (برای جا شدن در صفحه کوچک شد)"
+
+#: src/actions.c:178
+msgid "No terminal found; set \"terminal\" in the configuration"
+msgstr "ترمینالی پیدا نشد؛ \"terminal\" را در پیکربندی تنظیم کنید"
+
+#: src/actions.c:184
+msgid "No launcher found; set \"launcher\" in the configuration"
+msgstr "راه‌اندازی پیدا نشد؛ \"launcher\" را در پیکربندی تنظیم کنید"
+
+#: src/actions.c:190
+msgid "No browser found; set \"browser\" in the configuration"
+msgstr "مرورگری پیدا نشد؛ \"browser\" را در پیکربندی تنظیم کنید"
+
+#: src/actions.c:200
+msgid "No file manager found; set \"filemanager\" in the configuration"
+msgstr "مدیر پرونده‌ای پیدا نشد؛ \"filemanager\" را در پیکربندی تنظیم کنید"
+
+#: src/actions.c:206
+msgid "No screen locker found; set \"locker\" in the configuration"
+msgstr "قفل‌کنندهٔ صفحه‌ای پیدا نشد؛ \"locker\" را در پیکربندی تنظیم کنید"
+
+#: src/actions.c:218
+msgid "No way to shut down found; set \"shutdown\" in the configuration"
+msgstr "راهی برای خاموش کردن پیدا نشد؛ \"shutdown\" را در پیکربندی تنظیم کنید"
+
+#: src/actions.c:224
+msgid "No way to restart found; set \"restart\" in the configuration"
+msgstr ""
+"راهی برای راه‌اندازی دوباره پیدا نشد؛ \"restart\" را در پیکربندی تنظیم کنید"
+
+#: src/actions.c:230
+msgid ""
+"No notification history found; set \"notifications_history\" in the "
+"configuration"
+msgstr ""
+"تاریخچهٔ اعلان‌ها پیدا نشد؛ \"notifications_history\" را در پیکربندی تنظیم کنید"
+
+#: src/actions.c:286
+msgid "Layout: floating windows"
+msgstr "چیدمان: پنجره‌های شناور"
+
+#: src/actions.c:287
+msgid "Layout: one window at a time"
+msgstr "چیدمان: یک پنجره در هر زمان"
+
+#: src/actions.c:288
+msgid "Layout: tiled windows"
+msgstr "چیدمان: پنجره‌های کاشی‌وار"
+
+#: src/config.c:193
+msgid "left"
+msgstr "به چپ"
+
+#: src/config.c:193
+msgid "right"
+msgstr "به راست"
+
+#: src/config.c:193
+msgid "up"
+msgstr "به بالا"
+
+#: src/config.c:193
+msgid "down"
+msgstr "به پایین"
+
+#: src/config.c:195
+msgid "tile"
+msgstr "کاشی‌وار"
+
+#: src/config.c:195
+msgid "floating"
+msgstr "شناور"
+
+#: src/config.c:195
+msgid "monocle"
+msgstr "یکی‌یکی"
+
+#: src/config.c:195 src/config.c:1130 src/config.c:1132
+msgid "previous"
+msgstr "قبلی"
+
+#: src/config.c:195
+msgid "toggle"
+msgstr "تغییر وضعیت"
+
+#: src/config.c:440
+msgid "Landscape"
+msgstr "افقی"
+
+#: src/config.c:441
+msgid "Portrait"
+msgstr "عمودی"
+
+#: src/config.c:442
+msgid "Square"
+msgstr "مربع"
+
+#: src/config.c:1115
+#, c-format
+msgid "Nothing (the key is swallowed)"
+msgstr "هیچ (کلید نادیده گرفته می‌شود)"
+
+#: src/config.c:1116
+#, c-format
+msgid "Run: %s"
+msgstr "اجرا: %s"
+
+#: src/config.c:1117
+#, c-format
+msgid "Open a terminal"
+msgstr "باز کردن یک ترمینال"
+
+#: src/config.c:1118
+#, c-format
+msgid "Open the launcher"
+msgstr "باز کردن راه‌انداز"
+
+#: src/config.c:1119
+#, c-format
+msgid "Open the web browser"
+msgstr "باز کردن مرورگر وب"
+
+#: src/config.c:1120
+#, c-format
+msgid "Open the file manager in the home folder"
+msgstr "باز کردن مدیر پرونده در پوشهٔ خانه"
+
+#: src/config.c:1121
+#, c-format
+msgid "Lock the screen"
+msgstr "قفل کردن صفحه"
+
+#: src/config.c:1122
+#, c-format
+msgid "Log out"
+msgstr "خروج از نشست"
+
+#: src/config.c:1123
+#, c-format
+msgid "Shut down the computer"
+msgstr "خاموش کردن رایانه"
+
+#: src/config.c:1124
+#, c-format
+msgid "Restart the computer"
+msgstr "راه‌اندازی دوبارهٔ رایانه"
+
+#: src/config.c:1125
+#, c-format
+msgid "Show the notifications that went away"
+msgstr "نمایش اعلان‌هایی که ناپدید شدند"
+
+#: src/config.c:1126
+#, c-format
+msgid "Show these shortcuts"
+msgstr "نمایش این میان‌برها"
+
+#: src/config.c:1128
+#, c-format
+msgid "Focus the window %s"
+msgstr "فوکوس روی پنجرهٔ %s"
+
+#: src/config.c:1128
+#, c-format
+msgid "Focus the window to the %s"
+msgstr "فوکوس روی پنجرهٔ %s"
+
+#: src/config.c:1129
+msgid "above"
+msgstr "بالا"
+
+#: src/config.c:1129
+msgid "below"
+msgstr "پایین"
+
+#: src/config.c:1130
+#, c-format
+msgid "Focus the %s window"
+msgstr "فوکوس روی پنجرهٔ %s"
+
+#: src/config.c:1130 src/config.c:1132
+msgid "next"
+msgstr "بعدی"
+
+#: src/config.c:1132
+#, c-format
+msgid "Swap the window with the %s one"
+msgstr "جابه‌جایی پنجره با %s"
+
+#: src/config.c:1133
+#, c-format
+msgid "Swap the window with the first one"
+msgstr "جابه‌جایی پنجره با اولی"
+
+#: src/config.c:1135
+#, c-format
+msgid "Show all workspaces"
+msgstr "نمایش همهٔ فضاهای کاری"
+
+#: src/config.c:1136
+#, c-format
+msgid "Show the next workspace"
+msgstr "نمایش فضای کاری بعدی"
+
+#: src/config.c:1137
+#, c-format
+msgid "Show the previous workspace"
+msgstr "نمایش فضای کاری قبلی"
+
+#: src/config.c:1138
+#, c-format
+msgid "Go back to the workspaces shown before"
+msgstr "بازگشت به فضاهای کاری که قبلاً نمایش داده می‌شدند"
+
+#: src/config.c:1139
+#, c-format
+msgid "Show workspace %d"
+msgstr "نمایش فضای کاری %d"
+
+#: src/config.c:1141
+#, c-format
+msgid "Show or hide workspace %d as well"
+msgstr "نمایش یا پنهان کردن فضای کاری %d هم"
+
+#: src/config.c:1143
+#, c-format
+msgid "Put the window on all workspaces"
+msgstr "گذاشتن پنجره روی همهٔ فضاهای کاری"
+
+#: src/config.c:1144
+#, c-format
+msgid "Move the window to the next workspace"
+msgstr "انتقال پنجره به فضای کاری بعدی"
+
+#: src/config.c:1145
+#, c-format
+msgid "Move the window to the previous workspace"
+msgstr "انتقال پنجره به فضای کاری قبلی"
+
+#: src/config.c:1146
+#, c-format
+msgid "Move the window to workspace %d"
+msgstr "انتقال پنجره به فضای کاری %d"
+
+#: src/config.c:1148
+#, c-format
+msgid "Add or remove workspace %d from the window"
+msgstr "افزودن یا برداشتن فضای کاری %d از پنجره"
+
+#: src/config.c:1149
+#, c-format
+msgid "Close the window"
+msgstr "بستن پنجره"
+
+#: src/config.c:1151
+#, c-format
+msgid "Back to the previous layout"
+msgstr "بازگشت به چیدمان قبلی"
+
+#: src/config.c:1152
+#, c-format
+msgid "Toggle between tiled and floating layout"
+msgstr "جابه‌جایی بین چیدمان کاشی‌وار و شناور"
+
+#: src/config.c:1153
+#, c-format
+msgid "Layout: %s"
+msgstr "چیدمان: %s"
+
+#: src/config.c:1155
+#, c-format
+msgid "Toggle floating for the window"
+msgstr "تغییر شناور بودن پنجره"
+
+#: src/config.c:1156
+#, c-format
+msgid "Toggle fullscreen"
+msgstr "تغییر تمام‌صفحه"
+
+#: src/config.c:1157
+#, c-format
+msgid "Resize the floating window to the next preset size"
+msgstr "تغییر اندازهٔ پنجرهٔ شناور به اندازهٔ ازپیش‌تعیین‌شدهٔ بعدی"
+
+#: src/config.c:1158
+#, c-format
+msgid "Move the window %s"
+msgstr "انتقال پنجره %s"
+
+#: src/config.c:1159
+#, c-format
+msgid "Resize the window %s"
+msgstr "تغییر اندازهٔ پنجره %s"
+
+#: src/config.c:1160
+#, c-format
+msgid "Focus the monitor to the %s"
+msgstr "فوکوس روی نمایشگر %s"
+
+#: src/config.c:1161
+#, c-format
+msgid "Move the window to the monitor to the %s"
+msgstr "انتقال پنجره به نمایشگر %s"
+
+#: src/config.c:1162
+#, c-format
+msgid "Reload the configuration"
+msgstr "بارگذاری دوبارهٔ پیکربندی"
+
+#: src/config.c:1163
+#, c-format
+msgid "Quit"
+msgstr "خروج"
+
+#: src/config.c:1164
+#, c-format
+msgid "Switch to virtual terminal %d"
+msgstr "رفتن به ترمینال مجازی %d"
+
+#: src/config.c:1165
+#, c-format
+msgid "Send the key: %s"
+msgstr "فرستادن کلید: %s"
+
+#: src/config.c:1166
+#, c-format
+msgid "Magnifier: %s"
+msgstr "ذره‌بین: %s"
+
+#: src/config.c:1166
+msgid "zoom in"
+msgstr "بزرگ‌نمایی"
+
+#: src/config.c:1166
+msgid "zoom out"
+msgstr "کوچک‌نمایی"
+
+#: src/config.c:1166
+msgid "off"
+msgstr "خاموش"
+
+#: src/config.c:1167
+#, c-format
+msgid "Drag to move the window"
+msgstr "برای انتقال پنجره بکشید"
+
+#: src/config.c:1168
+#, c-format
+msgid "Drag to resize the window"
+msgstr "برای تغییر اندازهٔ پنجره بکشید"
+
+#: src/config.c:1169
+#, c-format
+msgid "Drag to rearrange tiled windows"
+msgstr "برای چیدمان دوبارهٔ پنجره‌های کاشی‌وار بکشید"
+
+#: src/config.c:1175 src/config.c:1211
+msgid "Hardware keys"
+msgstr "کلیدهای سخت‌افزاری"
+
+#: src/config.c:1177 src/config.c:1211
+msgid "Programs"
+msgstr "برنامه‌ها"
+
+#: src/config.c:1180 src/config.c:1211
+msgid "Windows"
+msgstr "پنجره‌ها"
+
+#: src/config.c:1181 src/config.c:1211
+msgid "Layout"
+msgstr "چیدمان"
+
+#: src/config.c:1183 src/config.c:1211
+msgid "Workspaces"
+msgstr "فضاهای کاری"
+
+#: src/config.c:1184 src/config.c:1211
+msgid "Monitors"
+msgstr "نمایشگرها"
+
+#: src/config.c:1185 src/config.c:1211
+msgid "Session"
+msgstr "نشست"
+
+#: src/config.c:1212
+#, c-format
+msgid "Shortcuts in effect (%s is the modifier key)\n"
+msgstr "میان‌برهای فعال (%s کلید تغییردهنده است)\n"
+
+#: src/input.c:1327
+msgid "Invalid xkb settings; using the default keyboard layout"
+msgstr "تنظیمات xkb نامعتبر است؛ از چیدمان پیش‌فرض صفحه‌کلید استفاده می‌شود"
+
+#: src/main.c:20
+msgid ""
+"Usage: pacland [options]\n"
+"  -c, --config FILE   read only FILE as the configuration\n"
+"  -m MOD              the modifier key: super, alt, ctrl or shift\n"
+"  -s COMMAND          also run COMMAND at startup (it gets SIGTERM at exit)\n"
+"  -t, --check         check the configuration, print every problem and exit\n"
+"      --config-path   print the configuration files looked for, and which "
+"exist, and exit\n"
+"      --keys          print the key bindings in effect and exit\n"
+"  -v                  print the version\n"
+"  -h                  this help\n"
+msgstr ""
+"نحوهٔ استفاده: pacland [گزینه‌ها]\n"
+"  -c, --config پرونده  فقط پرونده را به عنوان پیکربندی می‌خواند\n"
+"  -m MOD              کلید تغییردهنده: super، alt، ctrl یا shift\n"
+"  -s دستور            هنگام شروع دستور را هم اجرا می‌کند (هنگام خروج SIGTERM "
+"می‌گیرد)\n"
+"  -t, --check         پیکربندی را بررسی می‌کند، هر مشکل را چاپ می‌کند و خارج "
+"می‌شود\n"
+"      --config-path   پرونده‌های پیکربندی جست‌وجوشده و اینکه کدام وجود دارند "
+"را چاپ می‌کند و خارج می‌شود\n"
+"      --keys          اتصال‌های کلید فعال را چاپ می‌کند و خارج می‌شود\n"
+"  -v                  نسخه را چاپ می‌کند\n"
+"  -h                  این راهنما\n"
+
+#: src/main.c:33 src/main.c:34 src/main.c:35
+msgid "error"
+msgstr "خطا"
+
+#: src/main.c:33 src/main.c:34 src/main.c:35
+msgid "warning"
+msgstr "هشدار"
+
+#: src/main.c:40 src/main.c:46
+msgid "found"
+msgstr "پیدا شد"
+
+#: src/main.c:40 src/main.c:46
+msgid "missing"
+msgstr "موجود نیست"
+
+#: src/main.c:75
+#, c-format
+msgid "pacland: -m needs super, alt, ctrl or shift\n"
+msgstr "pacland: -m به super، alt، ctrl یا shift نیاز دارد\n"
+
+#: src/main.c:104
+#, c-format
+msgid ""
+"pacland: running inside another Wayland session: using Alt as the modifier "
+"(set mod or use -m to change)\n"
+msgstr ""
+"pacland: درون نشست Wayland دیگری اجرا می‌شود: از Alt به عنوان کلید تغییردهنده "
+"استفاده می‌شود (برای تغییر، mod را تنظیم کنید یا از -m استفاده کنید)\n"
+
+#: src/main.c:107
+#, c-format
+msgid "pacland: cannot use the language \"%s\"\n"
+msgstr "pacland: نمی‌توان از زبان \"%s\" استفاده کرد\n"
+
+#: src/output.c:122
+msgid "The magnifier does not work on a rotated monitor"
+msgstr "ذره‌بین روی نمایشگر چرخانده‌شده کار نمی‌کند"
+
+#: src/output.c:138
+msgid "Magnifier off"
+msgstr "ذره‌بین خاموش"
+
+#: src/output.c:139
+#, c-format
+msgid "Magnifier: %.1f times"
+msgstr "ذره‌بین: %.1f برابر"
+
+#: src/server.c:213
+msgid "pacland: reload failed, keeping the old configuration"
+msgstr "pacland: بارگذاری دوباره ناموفق بود، پیکربندی قبلی نگه داشته می‌شود"
+
+#: src/server.c:220
+msgid "pacland: configuration"
+msgstr "pacland: پیکربندی"
+
+#: src/server.c:221
+msgid "Configuration reloaded"
+msgstr "پیکربندی دوباره بارگذاری شد"
+
+#: src/server.c:468
+msgid "pacland: configuration problems"
+msgstr "pacland: مشکلات پیکربندی"
+
+#: pacommon/src/config_file.c:83
+#, c-format
+msgid "%s: %s: cannot be read: %s\n"
+msgstr "%s: %s: خوانده نمی‌شود: %s\n"
+
+#: pacommon/src/config_file.c:88
+msgid "not a regular file"
+msgstr "پروندهٔ عادی نیست"
+
+#: pacommon/src/config_file.c:89
+msgid "too large"
+msgstr "بیش از حد بزرگ"
+
+#: pacommon/src/config_file.c:92
+msgid "cannot be read"
+msgstr "خوانده نمی‌شود"
+
+#: pacommon/src/config_file.c:93
+#, c-format
+msgid "%s: %s: %s, ignored\n"
+msgstr "%s: %s: %s، نادیده گرفته شد\n"
+
+#: pacommon/src/config_file.c:105
+#, c-format
+msgid "%s: %s:%d: line too long, ignored\n"
+msgstr "%s: %s:%d: خط بیش از حد طولانی است، نادیده گرفته شد\n"
+
+#: pacommon/src/config_file.c:106
+#, c-format
+msgid "%s: %s:%d: line has a NUL byte, ignored\n"
+msgstr "%s: %s:%d: خط بایت NUL دارد، نادیده گرفته شد\n"
+
+#: pacommon/src/config_file.c:118
+#, c-format
+msgid "%s: %s:%d: expected \"key = value\"\n"
+msgstr "%s: %s:%d: \"کلید = مقدار\" انتظار می‌رفت\n"
+
+#: pacommon/src/config_file.c:126
+#, c-format
+msgid "%s: %s:%d: ignoring \"%s = %s\"\n"
+msgstr "%s: %s:%d: \"%s = %s\" نادیده گرفته شد\n"
+
+#: pacommon/src/config_file.c:132
+#, c-format
+msgid "%s: %s: too large, the rest is ignored\n"
+msgstr "%s: %s: بیش از حد بزرگ است، بقیه نادیده گرفته می‌شود\n"

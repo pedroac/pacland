@@ -1,0 +1,554 @@
+# Bengali translation of pacland.
+# Copyright (C) 2026 the pacland authors
+# This file is distributed under the same license as the pacland package.
+# Machine-written: please review with a native speaker.
+msgid ""
+msgstr ""
+"Project-Id-Version: pacland 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 22:21+0000\n"
+"PO-Revision-Date: 2026-12-02 00:00+0000\n"
+"Last-Translator: machine translation, not reviewed\n"
+"Language-Team: Bengali\n"
+"Language: bn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/actions.c:100
+msgid "No terminal found to show the shortcuts; run \"pacland --keys\""
+msgstr "শর্টকাট দেখানোর জন্য কোনো টার্মিনাল পাওয়া যায়নি; \"pacland --keys\" চালান"
+
+#: src/actions.c:147
+#, c-format
+msgid "%d×%d (made smaller to fit the screen)"
+msgstr "%d×%d (পর্দায় ধরাতে ছোট করা হয়েছে)"
+
+#: src/actions.c:178
+msgid "No terminal found; set \"terminal\" in the configuration"
+msgstr "কোনো টার্মিনাল পাওয়া যায়নি; কনফিগারেশনে \"terminal\" সেট করুন"
+
+#: src/actions.c:184
+msgid "No launcher found; set \"launcher\" in the configuration"
+msgstr "কোনো লঞ্চার পাওয়া যায়নি; কনফিগারেশনে \"launcher\" সেট করুন"
+
+#: src/actions.c:190
+msgid "No browser found; set \"browser\" in the configuration"
+msgstr "কোনো ব্রাউজার পাওয়া যায়নি; কনফিগারেশনে \"browser\" সেট করুন"
+
+#: src/actions.c:200
+msgid "No file manager found; set \"filemanager\" in the configuration"
+msgstr "কোনো ফাইল ম্যানেজার পাওয়া যায়নি; কনফিগারেশনে \"filemanager\" সেট করুন"
+
+#: src/actions.c:206
+msgid "No screen locker found; set \"locker\" in the configuration"
+msgstr "কোনো স্ক্রিন লকার পাওয়া যায়নি; কনফিগারেশনে \"locker\" সেট করুন"
+
+#: src/actions.c:218
+msgid "No way to shut down found; set \"shutdown\" in the configuration"
+msgstr "বন্ধ করার কোনো উপায় পাওয়া যায়নি; কনফিগারেশনে \"shutdown\" সেট করুন"
+
+#: src/actions.c:224
+msgid "No way to restart found; set \"restart\" in the configuration"
+msgstr "রিস্টার্ট করার কোনো উপায় পাওয়া যায়নি; কনফিগারেশনে \"restart\" সেট করুন"
+
+#: src/actions.c:230
+msgid ""
+"No notification history found; set \"notifications_history\" in the "
+"configuration"
+msgstr ""
+"কোনো বিজ্ঞপ্তির ইতিহাস পাওয়া যায়নি; কনফিগারেশনে \"notifications_history\" সেট "
+"করুন"
+
+#: src/actions.c:286
+msgid "Layout: floating windows"
+msgstr "লেআউট: ভাসমান উইন্ডো"
+
+#: src/actions.c:287
+msgid "Layout: one window at a time"
+msgstr "লেআউট: একবারে একটি উইন্ডো"
+
+#: src/actions.c:288
+msgid "Layout: tiled windows"
+msgstr "লেআউট: টাইল করা উইন্ডো"
+
+#: src/config.c:193
+msgid "left"
+msgstr "বামে"
+
+#: src/config.c:193
+msgid "right"
+msgstr "ডানে"
+
+#: src/config.c:193
+msgid "up"
+msgstr "উপরে"
+
+#: src/config.c:193
+msgid "down"
+msgstr "নিচে"
+
+#: src/config.c:195
+msgid "tile"
+msgstr "টাইল"
+
+#: src/config.c:195
+msgid "floating"
+msgstr "ভাসমান"
+
+#: src/config.c:195
+msgid "monocle"
+msgstr "একবারে একটি"
+
+#: src/config.c:195 src/config.c:1130 src/config.c:1132
+msgid "previous"
+msgstr "আগের"
+
+#: src/config.c:195
+msgid "toggle"
+msgstr "টগল"
+
+#: src/config.c:440
+msgid "Landscape"
+msgstr "আড়াআড়ি"
+
+#: src/config.c:441
+msgid "Portrait"
+msgstr "লম্বালম্বি"
+
+#: src/config.c:442
+msgid "Square"
+msgstr "বর্গাকার"
+
+#: src/config.c:1115
+#, c-format
+msgid "Nothing (the key is swallowed)"
+msgstr "কিছু নয় (কী গিলে ফেলা হয়)"
+
+#: src/config.c:1116
+#, c-format
+msgid "Run: %s"
+msgstr "চালান: %s"
+
+#: src/config.c:1117
+#, c-format
+msgid "Open a terminal"
+msgstr "একটি টার্মিনাল খুলুন"
+
+#: src/config.c:1118
+#, c-format
+msgid "Open the launcher"
+msgstr "লঞ্চার খুলুন"
+
+#: src/config.c:1119
+#, c-format
+msgid "Open the web browser"
+msgstr "ওয়েব ব্রাউজার খুলুন"
+
+#: src/config.c:1120
+#, c-format
+msgid "Open the file manager in the home folder"
+msgstr "হোম ফোল্ডারে ফাইল ম্যানেজার খুলুন"
+
+#: src/config.c:1121
+#, c-format
+msgid "Lock the screen"
+msgstr "পর্দা লক করুন"
+
+#: src/config.c:1122
+#, c-format
+msgid "Log out"
+msgstr "লগ আউট"
+
+#: src/config.c:1123
+#, c-format
+msgid "Shut down the computer"
+msgstr "কম্পিউটার বন্ধ করুন"
+
+#: src/config.c:1124
+#, c-format
+msgid "Restart the computer"
+msgstr "কম্পিউটার রিস্টার্ট করুন"
+
+#: src/config.c:1125
+#, c-format
+msgid "Show the notifications that went away"
+msgstr "যে বিজ্ঞপ্তিগুলো চলে গেছে সেগুলো দেখান"
+
+#: src/config.c:1126
+#, c-format
+msgid "Show these shortcuts"
+msgstr "এই শর্টকাটগুলো দেখান"
+
+#: src/config.c:1128
+#, c-format
+msgid "Focus the window %s"
+msgstr "%s উইন্ডোতে ফোকাস করুন"
+
+#: src/config.c:1128
+#, c-format
+msgid "Focus the window to the %s"
+msgstr "%s উইন্ডোতে ফোকাস করুন"
+
+#: src/config.c:1129
+msgid "above"
+msgstr "উপরের"
+
+#: src/config.c:1129
+msgid "below"
+msgstr "নিচের"
+
+#: src/config.c:1130
+#, c-format
+msgid "Focus the %s window"
+msgstr "%s উইন্ডোতে ফোকাস করুন"
+
+#: src/config.c:1130 src/config.c:1132
+msgid "next"
+msgstr "পরের"
+
+#: src/config.c:1132
+#, c-format
+msgid "Swap the window with the %s one"
+msgstr "উইন্ডোকে %s টির সাথে অদলবদল করুন"
+
+#: src/config.c:1133
+#, c-format
+msgid "Swap the window with the first one"
+msgstr "উইন্ডোকে প্রথমটির সাথে অদলবদল করুন"
+
+#: src/config.c:1135
+#, c-format
+msgid "Show all workspaces"
+msgstr "সব ওয়ার্কস্পেস দেখান"
+
+#: src/config.c:1136
+#, c-format
+msgid "Show the next workspace"
+msgstr "পরের ওয়ার্কস্পেস দেখান"
+
+#: src/config.c:1137
+#, c-format
+msgid "Show the previous workspace"
+msgstr "আগের ওয়ার্কস্পেস দেখান"
+
+#: src/config.c:1138
+#, c-format
+msgid "Go back to the workspaces shown before"
+msgstr "আগে দেখানো ওয়ার্কস্পেসে ফিরে যান"
+
+#: src/config.c:1139
+#, c-format
+msgid "Show workspace %d"
+msgstr "ওয়ার্কস্পেস %d দেখান"
+
+#: src/config.c:1141
+#, c-format
+msgid "Show or hide workspace %d as well"
+msgstr "ওয়ার্কস্পেস %d-ও দেখান বা লুকান"
+
+#: src/config.c:1143
+#, c-format
+msgid "Put the window on all workspaces"
+msgstr "উইন্ডোকে সব ওয়ার্কস্পেসে রাখুন"
+
+#: src/config.c:1144
+#, c-format
+msgid "Move the window to the next workspace"
+msgstr "উইন্ডোকে পরের ওয়ার্কস্পেসে সরান"
+
+#: src/config.c:1145
+#, c-format
+msgid "Move the window to the previous workspace"
+msgstr "উইন্ডোকে আগের ওয়ার্কস্পেসে সরান"
+
+#: src/config.c:1146
+#, c-format
+msgid "Move the window to workspace %d"
+msgstr "উইন্ডোকে ওয়ার্কস্পেস %d-এ সরান"
+
+#: src/config.c:1148
+#, c-format
+msgid "Add or remove workspace %d from the window"
+msgstr "উইন্ডো থেকে ওয়ার্কস্পেস %d যোগ বা সরান"
+
+#: src/config.c:1149
+#, c-format
+msgid "Close the window"
+msgstr "উইন্ডো বন্ধ করুন"
+
+#: src/config.c:1151
+#, c-format
+msgid "Back to the previous layout"
+msgstr "আগের লেআউটে ফিরে যান"
+
+#: src/config.c:1152
+#, c-format
+msgid "Toggle between tiled and floating layout"
+msgstr "টাইল ও ভাসমান লেআউটের মধ্যে বদলান"
+
+#: src/config.c:1153
+#, c-format
+msgid "Layout: %s"
+msgstr "লেআউট: %s"
+
+#: src/config.c:1155
+#, c-format
+msgid "Toggle floating for the window"
+msgstr "উইন্ডোর ভাসমান অবস্থা টগল করুন"
+
+#: src/config.c:1156
+#, c-format
+msgid "Toggle fullscreen"
+msgstr "ফুলস্ক্রিন টগল করুন"
+
+#: src/config.c:1157
+#, c-format
+msgid "Resize the floating window to the next preset size"
+msgstr "ভাসমান উইন্ডোটিকে পরের পূর্বনির্ধারিত মাপে আনুন"
+
+#: src/config.c:1158
+#, c-format
+msgid "Move the window %s"
+msgstr "উইন্ডোকে %s সরান"
+
+#: src/config.c:1159
+#, c-format
+msgid "Resize the window %s"
+msgstr "উইন্ডোর আকার %s বদলান"
+
+#: src/config.c:1160
+#, c-format
+msgid "Focus the monitor to the %s"
+msgstr "%s মনিটরে ফোকাস করুন"
+
+#: src/config.c:1161
+#, c-format
+msgid "Move the window to the monitor to the %s"
+msgstr "উইন্ডোকে %s মনিটরে সরান"
+
+#: src/config.c:1162
+#, c-format
+msgid "Reload the configuration"
+msgstr "কনফিগারেশন আবার লোড করুন"
+
+#: src/config.c:1163
+#, c-format
+msgid "Quit"
+msgstr "প্রস্থান"
+
+#: src/config.c:1164
+#, c-format
+msgid "Switch to virtual terminal %d"
+msgstr "ভার্চুয়াল টার্মিনাল %d-এ যান"
+
+#: src/config.c:1165
+#, c-format
+msgid "Send the key: %s"
+msgstr "কী পাঠান: %s"
+
+#: src/config.c:1166
+#, c-format
+msgid "Magnifier: %s"
+msgstr "ম্যাগনিফায়ার: %s"
+
+#: src/config.c:1166
+msgid "zoom in"
+msgstr "জুম ইন"
+
+#: src/config.c:1166
+msgid "zoom out"
+msgstr "জুম আউট"
+
+#: src/config.c:1166
+msgid "off"
+msgstr "বন্ধ"
+
+#: src/config.c:1167
+#, c-format
+msgid "Drag to move the window"
+msgstr "উইন্ডো সরাতে টানুন"
+
+#: src/config.c:1168
+#, c-format
+msgid "Drag to resize the window"
+msgstr "উইন্ডোর আকার বদলাতে টানুন"
+
+#: src/config.c:1169
+#, c-format
+msgid "Drag to rearrange tiled windows"
+msgstr "টাইল করা উইন্ডো নতুন করে সাজাতে টানুন"
+
+#: src/config.c:1175 src/config.c:1211
+msgid "Hardware keys"
+msgstr "হার্ডওয়্যার কী"
+
+#: src/config.c:1177 src/config.c:1211
+msgid "Programs"
+msgstr "প্রোগ্রাম"
+
+#: src/config.c:1180 src/config.c:1211
+msgid "Windows"
+msgstr "উইন্ডো"
+
+#: src/config.c:1181 src/config.c:1211
+msgid "Layout"
+msgstr "লেআউট"
+
+#: src/config.c:1183 src/config.c:1211
+msgid "Workspaces"
+msgstr "ওয়ার্কস্পেস"
+
+#: src/config.c:1184 src/config.c:1211
+msgid "Monitors"
+msgstr "মনিটর"
+
+#: src/config.c:1185 src/config.c:1211
+msgid "Session"
+msgstr "সেশন"
+
+#: src/config.c:1212
+#, c-format
+msgid "Shortcuts in effect (%s is the modifier key)\n"
+msgstr "কার্যকর শর্টকাট (%s হলো মডিফায়ার কী)\n"
+
+#: src/input.c:1327
+msgid "Invalid xkb settings; using the default keyboard layout"
+msgstr "xkb সেটিংস অবৈধ; ডিফল্ট কীবোর্ড লেআউট ব্যবহার করা হচ্ছে"
+
+#: src/main.c:20
+msgid ""
+"Usage: pacland [options]\n"
+"  -c, --config FILE   read only FILE as the configuration\n"
+"  -m MOD              the modifier key: super, alt, ctrl or shift\n"
+"  -s COMMAND          also run COMMAND at startup (it gets SIGTERM at exit)\n"
+"  -t, --check         check the configuration, print every problem and exit\n"
+"      --config-path   print the configuration files looked for, and which "
+"exist, and exit\n"
+"      --keys          print the key bindings in effect and exit\n"
+"  -v                  print the version\n"
+"  -h                  this help\n"
+msgstr ""
+"ব্যবহার: pacland [বিকল্প]\n"
+"  -c, --config ফাইল  শুধু ফাইলটিকে কনফিগারেশন হিসেবে পড়ে\n"
+"  -m MOD              মডিফায়ার কী: super, alt, ctrl বা shift\n"
+"  -s কমান্ড           শুরুতে কমান্ডটিও চালায় (প্রস্থানের সময় সে SIGTERM পায়)\n"
+"  -t, --check         কনফিগারেশন যাচাই করে, প্রতিটি সমস্যা ছাপে এবং প্রস্থান "
+"করে\n"
+"      --config-path   খোঁজা কনফিগারেশন ফাইল ও কোনগুলো আছে তা ছাপে এবং প্রস্থান "
+"করে\n"
+"      --keys          কার্যকর কী বাইন্ডিং ছাপে এবং প্রস্থান করে\n"
+"  -v                  সংস্করণ ছাপে\n"
+"  -h                  এই সহায়তা\n"
+
+#: src/main.c:33 src/main.c:34 src/main.c:35
+msgid "error"
+msgstr "ত্রুটি"
+
+#: src/main.c:33 src/main.c:34 src/main.c:35
+msgid "warning"
+msgstr "সতর্কতা"
+
+#: src/main.c:40 src/main.c:46
+msgid "found"
+msgstr "পাওয়া গেছে"
+
+#: src/main.c:40 src/main.c:46
+msgid "missing"
+msgstr "নেই"
+
+#: src/main.c:75
+#, c-format
+msgid "pacland: -m needs super, alt, ctrl or shift\n"
+msgstr "pacland: -m-এর জন্য super, alt, ctrl বা shift দরকার\n"
+
+#: src/main.c:104
+#, c-format
+msgid ""
+"pacland: running inside another Wayland session: using Alt as the modifier "
+"(set mod or use -m to change)\n"
+msgstr ""
+"pacland: অন্য একটি Wayland সেশনের ভিতরে চলছে: মডিফায়ার হিসেবে Alt ব্যবহার করা "
+"হচ্ছে (বদলাতে mod সেট করুন বা -m ব্যবহার করুন)\n"
+
+#: src/main.c:107
+#, c-format
+msgid "pacland: cannot use the language \"%s\"\n"
+msgstr "pacland: \"%s\" ভাষা ব্যবহার করা যাচ্ছে না\n"
+
+#: src/output.c:122
+msgid "The magnifier does not work on a rotated monitor"
+msgstr "ঘোরানো মনিটরে ম্যাগনিফায়ার কাজ করে না"
+
+#: src/output.c:138
+msgid "Magnifier off"
+msgstr "ম্যাগনিফায়ার বন্ধ"
+
+#: src/output.c:139
+#, c-format
+msgid "Magnifier: %.1f times"
+msgstr "ম্যাগনিফায়ার: %.1f গুণ"
+
+#: src/server.c:213
+msgid "pacland: reload failed, keeping the old configuration"
+msgstr "pacland: আবার লোড ব্যর্থ হয়েছে, পুরোনো কনফিগারেশন রাখা হচ্ছে"
+
+#: src/server.c:220
+msgid "pacland: configuration"
+msgstr "pacland: কনফিগারেশন"
+
+#: src/server.c:221
+msgid "Configuration reloaded"
+msgstr "কনফিগারেশন আবার লোড হয়েছে"
+
+#: src/server.c:468
+msgid "pacland: configuration problems"
+msgstr "pacland: কনফিগারেশনের সমস্যা"
+
+#: pacommon/src/config_file.c:83
+#, c-format
+msgid "%s: %s: cannot be read: %s\n"
+msgstr "%s: %s: পড়া যায়নি: %s\n"
+
+#: pacommon/src/config_file.c:88
+msgid "not a regular file"
+msgstr "সাধারণ ফাইল নয়"
+
+#: pacommon/src/config_file.c:89
+msgid "too large"
+msgstr "খুব বড়"
+
+#: pacommon/src/config_file.c:92
+msgid "cannot be read"
+msgstr "পড়া যায় না"
+
+#: pacommon/src/config_file.c:93
+#, c-format
+msgid "%s: %s: %s, ignored\n"
+msgstr "%s: %s: %s, উপেক্ষা করা হলো\n"
+
+#: pacommon/src/config_file.c:105
+#, c-format
+msgid "%s: %s:%d: line too long, ignored\n"
+msgstr "%s: %s:%d: লাইন খুব লম্বা, উপেক্ষা করা হলো\n"
+
+#: pacommon/src/config_file.c:106
+#, c-format
+msgid "%s: %s:%d: line has a NUL byte, ignored\n"
+msgstr "%s: %s:%d: লাইনে NUL বাইট আছে, উপেক্ষা করা হলো\n"
+
+#: pacommon/src/config_file.c:118
+#, c-format
+msgid "%s: %s:%d: expected \"key = value\"\n"
+msgstr "%s: %s:%d: \"কী = মান\" প্রত্যাশিত\n"
+
+#: pacommon/src/config_file.c:126
+#, c-format
+msgid "%s: %s:%d: ignoring \"%s = %s\"\n"
+msgstr "%s: %s:%d: \"%s = %s\" উপেক্ষা করা হলো\n"
+
+#: pacommon/src/config_file.c:132
+#, c-format
+msgid "%s: %s: too large, the rest is ignored\n"
+msgstr "%s: %s: খুব বড়, বাকিটা উপেক্ষা করা হলো\n"

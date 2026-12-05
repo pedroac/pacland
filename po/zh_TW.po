@@ -1,0 +1,550 @@
+# Chinese (Traditional) translation of pacland.
+# Copyright (C) 2026 the pacland authors
+# This file is distributed under the same license as the pacland package.
+# Machine-written: please review with a native speaker.
+msgid ""
+msgstr ""
+"Project-Id-Version: pacland 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 22:21+0000\n"
+"PO-Revision-Date: 2026-12-02 00:00+0000\n"
+"Last-Translator: machine translation, not reviewed\n"
+"Language-Team: Chinese (Traditional)\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/actions.c:100
+msgid "No terminal found to show the shortcuts; run \"pacland --keys\""
+msgstr "找不到用於顯示快速鍵的終端機；請執行 \"pacland --keys\""
+
+#: src/actions.c:147
+#, c-format
+msgid "%d×%d (made smaller to fit the screen)"
+msgstr "%d×%d（已縮小以符合螢幕）"
+
+#: src/actions.c:178
+msgid "No terminal found; set \"terminal\" in the configuration"
+msgstr "找不到終端機；請在設定中設定 \"terminal\""
+
+#: src/actions.c:184
+msgid "No launcher found; set \"launcher\" in the configuration"
+msgstr "找不到啟動器；請在設定中設定 \"launcher\""
+
+#: src/actions.c:190
+msgid "No browser found; set \"browser\" in the configuration"
+msgstr "找不到瀏覽器；請在設定中設定 \"browser\""
+
+#: src/actions.c:200
+msgid "No file manager found; set \"filemanager\" in the configuration"
+msgstr "找不到檔案管理員；請在設定中設定 \"filemanager\""
+
+#: src/actions.c:206
+msgid "No screen locker found; set \"locker\" in the configuration"
+msgstr "找不到螢幕鎖；請在設定中設定 \"locker\""
+
+#: src/actions.c:218
+msgid "No way to shut down found; set \"shutdown\" in the configuration"
+msgstr "找不到關機方式；請在設定中設定 \"shutdown\""
+
+#: src/actions.c:224
+msgid "No way to restart found; set \"restart\" in the configuration"
+msgstr "找不到重新啟動方式；請在設定中設定 \"restart\""
+
+#: src/actions.c:230
+msgid ""
+"No notification history found; set \"notifications_history\" in the "
+"configuration"
+msgstr "找不到通知歷史；請在設定中設定 \"notifications_history\""
+
+#: src/actions.c:286
+msgid "Layout: floating windows"
+msgstr "版面：浮動視窗"
+
+#: src/actions.c:287
+msgid "Layout: one window at a time"
+msgstr "版面：一次一個視窗"
+
+#: src/actions.c:288
+msgid "Layout: tiled windows"
+msgstr "版面：並排視窗"
+
+#: src/config.c:193
+msgid "left"
+msgstr "左"
+
+#: src/config.c:193
+msgid "right"
+msgstr "右"
+
+#: src/config.c:193
+msgid "up"
+msgstr "上"
+
+#: src/config.c:193
+msgid "down"
+msgstr "下"
+
+#: src/config.c:195
+msgid "tile"
+msgstr "並排"
+
+#: src/config.c:195
+msgid "floating"
+msgstr "浮動"
+
+#: src/config.c:195
+msgid "monocle"
+msgstr "一次一個"
+
+#: src/config.c:195 src/config.c:1130 src/config.c:1132
+msgid "previous"
+msgstr "上一個"
+
+#: src/config.c:195
+msgid "toggle"
+msgstr "切換"
+
+#: src/config.c:440
+msgid "Landscape"
+msgstr "橫向"
+
+#: src/config.c:441
+msgid "Portrait"
+msgstr "直向"
+
+#: src/config.c:442
+msgid "Square"
+msgstr "正方形"
+
+#: src/config.c:1115
+#, c-format
+msgid "Nothing (the key is swallowed)"
+msgstr "無（該按鍵被吞掉）"
+
+#: src/config.c:1116
+#, c-format
+msgid "Run: %s"
+msgstr "執行：%s"
+
+#: src/config.c:1117
+#, c-format
+msgid "Open a terminal"
+msgstr "開啟終端機"
+
+#: src/config.c:1118
+#, c-format
+msgid "Open the launcher"
+msgstr "開啟啟動器"
+
+#: src/config.c:1119
+#, c-format
+msgid "Open the web browser"
+msgstr "開啟網頁瀏覽器"
+
+#: src/config.c:1120
+#, c-format
+msgid "Open the file manager in the home folder"
+msgstr "在家目錄中開啟檔案管理員"
+
+#: src/config.c:1121
+#, c-format
+msgid "Lock the screen"
+msgstr "鎖定螢幕"
+
+#: src/config.c:1122
+#, c-format
+msgid "Log out"
+msgstr "登出"
+
+#: src/config.c:1123
+#, c-format
+msgid "Shut down the computer"
+msgstr "關閉電腦"
+
+#: src/config.c:1124
+#, c-format
+msgid "Restart the computer"
+msgstr "重新啟動電腦"
+
+#: src/config.c:1125
+#, c-format
+msgid "Show the notifications that went away"
+msgstr "顯示已消失的通知"
+
+#: src/config.c:1126
+#, c-format
+msgid "Show these shortcuts"
+msgstr "顯示這些快速鍵"
+
+#: src/config.c:1128
+#, c-format
+msgid "Focus the window %s"
+msgstr "聚焦%s的視窗"
+
+#: src/config.c:1128
+#, c-format
+msgid "Focus the window to the %s"
+msgstr "聚焦%s的視窗"
+
+#: src/config.c:1129
+msgid "above"
+msgstr "上方"
+
+#: src/config.c:1129
+msgid "below"
+msgstr "下方"
+
+#: src/config.c:1130
+#, c-format
+msgid "Focus the %s window"
+msgstr "聚焦%s視窗"
+
+#: src/config.c:1130 src/config.c:1132
+msgid "next"
+msgstr "下一個"
+
+#: src/config.c:1132
+#, c-format
+msgid "Swap the window with the %s one"
+msgstr "將視窗與%s的視窗交換"
+
+#: src/config.c:1133
+#, c-format
+msgid "Swap the window with the first one"
+msgstr "將視窗與第一個視窗交換"
+
+#: src/config.c:1135
+#, c-format
+msgid "Show all workspaces"
+msgstr "顯示所有工作區"
+
+#: src/config.c:1136
+#, c-format
+msgid "Show the next workspace"
+msgstr "顯示下一個工作區"
+
+#: src/config.c:1137
+#, c-format
+msgid "Show the previous workspace"
+msgstr "顯示上一個工作區"
+
+#: src/config.c:1138
+#, c-format
+msgid "Go back to the workspaces shown before"
+msgstr "回到先前顯示的工作區"
+
+#: src/config.c:1139
+#, c-format
+msgid "Show workspace %d"
+msgstr "顯示工作區 %d"
+
+#: src/config.c:1141
+#, c-format
+msgid "Show or hide workspace %d as well"
+msgstr "同時顯示或隱藏工作區 %d"
+
+#: src/config.c:1143
+#, c-format
+msgid "Put the window on all workspaces"
+msgstr "將視窗放到所有工作區"
+
+#: src/config.c:1144
+#, c-format
+msgid "Move the window to the next workspace"
+msgstr "將視窗移到下一個工作區"
+
+#: src/config.c:1145
+#, c-format
+msgid "Move the window to the previous workspace"
+msgstr "將視窗移到上一個工作區"
+
+#: src/config.c:1146
+#, c-format
+msgid "Move the window to workspace %d"
+msgstr "將視窗移到工作區 %d"
+
+#: src/config.c:1148
+#, c-format
+msgid "Add or remove workspace %d from the window"
+msgstr "為視窗加入或移除工作區 %d"
+
+#: src/config.c:1149
+#, c-format
+msgid "Close the window"
+msgstr "關閉視窗"
+
+#: src/config.c:1151
+#, c-format
+msgid "Back to the previous layout"
+msgstr "回到上一個版面"
+
+#: src/config.c:1152
+#, c-format
+msgid "Toggle between tiled and floating layout"
+msgstr "在並排與浮動版面之間切換"
+
+#: src/config.c:1153
+#, c-format
+msgid "Layout: %s"
+msgstr "版面：%s"
+
+#: src/config.c:1155
+#, c-format
+msgid "Toggle floating for the window"
+msgstr "切換視窗的浮動"
+
+#: src/config.c:1156
+#, c-format
+msgid "Toggle fullscreen"
+msgstr "切換全螢幕"
+
+#: src/config.c:1157
+#, c-format
+msgid "Resize the floating window to the next preset size"
+msgstr "將浮動視窗調整為下一個預設尺寸"
+
+#: src/config.c:1158
+#, c-format
+msgid "Move the window %s"
+msgstr "將視窗向%s移動"
+
+#: src/config.c:1159
+#, c-format
+msgid "Resize the window %s"
+msgstr "將視窗向%s調整大小"
+
+#: src/config.c:1160
+#, c-format
+msgid "Focus the monitor to the %s"
+msgstr "聚焦%s的顯示器"
+
+#: src/config.c:1161
+#, c-format
+msgid "Move the window to the monitor to the %s"
+msgstr "將視窗移到%s的顯示器"
+
+#: src/config.c:1162
+#, c-format
+msgid "Reload the configuration"
+msgstr "重新載入設定"
+
+#: src/config.c:1163
+#, c-format
+msgid "Quit"
+msgstr "結束"
+
+#: src/config.c:1164
+#, c-format
+msgid "Switch to virtual terminal %d"
+msgstr "切換到虛擬終端機 %d"
+
+#: src/config.c:1165
+#, c-format
+msgid "Send the key: %s"
+msgstr "傳送按鍵：%s"
+
+#: src/config.c:1166
+#, c-format
+msgid "Magnifier: %s"
+msgstr "放大鏡：%s"
+
+#: src/config.c:1166
+msgid "zoom in"
+msgstr "放大"
+
+#: src/config.c:1166
+msgid "zoom out"
+msgstr "縮小"
+
+#: src/config.c:1166
+msgid "off"
+msgstr "關"
+
+#: src/config.c:1167
+#, c-format
+msgid "Drag to move the window"
+msgstr "拖曳以移動視窗"
+
+#: src/config.c:1168
+#, c-format
+msgid "Drag to resize the window"
+msgstr "拖曳以調整視窗大小"
+
+#: src/config.c:1169
+#, c-format
+msgid "Drag to rearrange tiled windows"
+msgstr "拖曳以重新排列並排的視窗"
+
+#: src/config.c:1175 src/config.c:1211
+msgid "Hardware keys"
+msgstr "硬體按鍵"
+
+#: src/config.c:1177 src/config.c:1211
+msgid "Programs"
+msgstr "程式"
+
+#: src/config.c:1180 src/config.c:1211
+msgid "Windows"
+msgstr "視窗"
+
+#: src/config.c:1181 src/config.c:1211
+msgid "Layout"
+msgstr "版面"
+
+#: src/config.c:1183 src/config.c:1211
+msgid "Workspaces"
+msgstr "工作區"
+
+#: src/config.c:1184 src/config.c:1211
+msgid "Monitors"
+msgstr "顯示器"
+
+#: src/config.c:1185 src/config.c:1211
+msgid "Session"
+msgstr "工作階段"
+
+#: src/config.c:1212
+#, c-format
+msgid "Shortcuts in effect (%s is the modifier key)\n"
+msgstr "目前生效的快速鍵（%s 是修飾鍵）\n"
+
+#: src/input.c:1327
+msgid "Invalid xkb settings; using the default keyboard layout"
+msgstr "xkb 設定無效；使用預設鍵盤配置"
+
+#: src/main.c:20
+msgid ""
+"Usage: pacland [options]\n"
+"  -c, --config FILE   read only FILE as the configuration\n"
+"  -m MOD              the modifier key: super, alt, ctrl or shift\n"
+"  -s COMMAND          also run COMMAND at startup (it gets SIGTERM at exit)\n"
+"  -t, --check         check the configuration, print every problem and exit\n"
+"      --config-path   print the configuration files looked for, and which "
+"exist, and exit\n"
+"      --keys          print the key bindings in effect and exit\n"
+"  -v                  print the version\n"
+"  -h                  this help\n"
+msgstr ""
+"用法：pacland [選項]\n"
+"  -c, --config 檔案   僅將檔案作為設定讀取\n"
+"  -m MOD              修飾鍵：super、alt、ctrl 或 shift\n"
+"  -s 指令             啟動時同時執行指令（結束時它會收到 SIGTERM）\n"
+"  -t, --check         檢查設定，印出所有問題後結束\n"
+"      --config-path   印出尋找過的設定檔及其是否存在後結束\n"
+"      --keys          印出目前生效的按鍵綁定後結束\n"
+"  -v                  印出版本\n"
+"  -h                  此說明\n"
+
+#: src/main.c:33 src/main.c:34 src/main.c:35
+msgid "error"
+msgstr "錯誤"
+
+#: src/main.c:33 src/main.c:34 src/main.c:35
+msgid "warning"
+msgstr "警告"
+
+#: src/main.c:40 src/main.c:46
+msgid "found"
+msgstr "已找到"
+
+#: src/main.c:40 src/main.c:46
+msgid "missing"
+msgstr "遺失"
+
+#: src/main.c:75
+#, c-format
+msgid "pacland: -m needs super, alt, ctrl or shift\n"
+msgstr "pacland：-m 需要 super、alt、ctrl 或 shift\n"
+
+#: src/main.c:104
+#, c-format
+msgid ""
+"pacland: running inside another Wayland session: using Alt as the modifier "
+"(set mod or use -m to change)\n"
+msgstr ""
+"pacland：正在另一個 Wayland 工作階段中執行：使用 Alt 作為修飾鍵（設定 mod 或"
+"使用 -m 變更）\n"
+
+#: src/main.c:107
+#, c-format
+msgid "pacland: cannot use the language \"%s\"\n"
+msgstr "pacland：無法使用語言 \"%s\"\n"
+
+#: src/output.c:122
+msgid "The magnifier does not work on a rotated monitor"
+msgstr "放大鏡在旋轉的顯示器上無法運作"
+
+#: src/output.c:138
+msgid "Magnifier off"
+msgstr "放大鏡已關閉"
+
+#: src/output.c:139
+#, c-format
+msgid "Magnifier: %.1f times"
+msgstr "放大鏡：%.1f 倍"
+
+#: src/server.c:213
+msgid "pacland: reload failed, keeping the old configuration"
+msgstr "pacland：重新載入失敗，保留舊設定"
+
+#: src/server.c:220
+msgid "pacland: configuration"
+msgstr "pacland：設定"
+
+#: src/server.c:221
+msgid "Configuration reloaded"
+msgstr "設定已重新載入"
+
+#: src/server.c:468
+msgid "pacland: configuration problems"
+msgstr "pacland：設定問題"
+
+#: pacommon/src/config_file.c:83
+#, c-format
+msgid "%s: %s: cannot be read: %s\n"
+msgstr "%s: %s: 無法讀取：%s\n"
+
+#: pacommon/src/config_file.c:88
+msgid "not a regular file"
+msgstr "不是一般檔案"
+
+#: pacommon/src/config_file.c:89
+msgid "too large"
+msgstr "太大"
+
+#: pacommon/src/config_file.c:92
+msgid "cannot be read"
+msgstr "無法讀取"
+
+#: pacommon/src/config_file.c:93
+#, c-format
+msgid "%s: %s: %s, ignored\n"
+msgstr "%s: %s: %s，已忽略\n"
+
+#: pacommon/src/config_file.c:105
+#, c-format
+msgid "%s: %s:%d: line too long, ignored\n"
+msgstr "%s: %s:%d: 行太長，已忽略\n"
+
+#: pacommon/src/config_file.c:106
+#, c-format
+msgid "%s: %s:%d: line has a NUL byte, ignored\n"
+msgstr "%s: %s:%d: 行中含有 NUL 位元組，已忽略\n"
+
+#: pacommon/src/config_file.c:118
+#, c-format
+msgid "%s: %s:%d: expected \"key = value\"\n"
+msgstr "%s: %s:%d: 應為 \"鍵 = 值\"\n"
+
+#: pacommon/src/config_file.c:126
+#, c-format
+msgid "%s: %s:%d: ignoring \"%s = %s\"\n"
+msgstr "%s: %s:%d: 已忽略 \"%s = %s\"\n"
+
+#: pacommon/src/config_file.c:132
+#, c-format
+msgid "%s: %s: too large, the rest is ignored\n"
+msgstr "%s: %s: 太大，其餘部分將被忽略\n"

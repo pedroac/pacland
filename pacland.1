@@ -1,0 +1,225 @@
+.TH PACLAND 1 "2026-11-14" "pacland 0.1.0" "User Commands"
+.SH NAME
+pacland \- a small tiling Wayland compositor
+.SH SYNOPSIS
+.B pacland
+[\fB\-c\fR \fIFILE\fR] [\fB\-m\fR \fIMOD\fR] [\fB\-s\fR \fICOMMAND\fR] [\fB\-t\fR] [\fB\-\-config\-path\fR] [\fB\-\-keys\fR] [\fB\-v\fR] [\fB\-h\fR]
+.SH DESCRIPTION
+.B pacland
+is a lean, event driven tiling compositor for Wayland, built on wlroots. It has ten workspaces per
+monitor, tiling in nested rows and columns (plus floating and monocle), optional window bars that make it
+usable with the mouse alone, and the usual protocols for panels, launchers, wallpapers, screen
+lockers and screen capture. X11 programs run through Xwayland, which is started when the first one is run
+(unless pacland was built with XWAYLAND=0); they get a window bar and are tiled like any other window.
+.PP
+Run it from a virtual terminal, or inside another Wayland session to try it (the modifier is then
+Alt, so the host's own shortcuts keep working).
+.SH OPTIONS
+.TP
+.BR \-c ", " \-\-config " " \fIFILE\fR
+Read only FILE as the configuration.
+.TP
+.B \-m \fIMOD\fR
+The modifier key used by every default binding: super (the default), alt, ctrl or shift. It wins over
+the configuration file.
+.TP
+.B \-s \fICOMMAND\fR
+Run COMMAND through /bin/sh at startup, besides the \fBstartup\fR commands of the configuration. It gets SIGTERM at exit. Its standard input receives a text
+line (\fBstatus layout=tile shown=1,2 focus=TITLE\fR) whenever the layout, the shown workspaces or the
+focused window change; a command that does not read it is not slowed down.
+.PP
+Any other program can read the same facts from the state file, \fB$XDG_RUNTIME_DIR/pacland\-SOCKET.state\fR, where SOCKET
+is the Wayland socket name (the file is also named by \fBPACLAND_STATE\fR in the environment of everything pacland starts).
+It holds one \fBkey=value\fR per line: \fBlayout\fR (tile, floating or monocle), \fBshown\fR (workspaces, comma separated)
+and \fBfocus\fR (the title of the focused window), for the focused monitor. It is replaced as a whole whenever one of them
+changes, so watch it with inotify (\fBMOVED_TO\fR on the folder) or read it when you need it; it is removed at exit.
+.TP
+.BR \-t ", " \-\-check
+Check the configuration, print every problem and exit with a non-zero status if there are errors.
+.TP
+.B \-\-config\-path
+Print the configuration files pacland reads, lowest priority first, each marked found or missing, and exit. With \fB\-c\fR, print only that file.
+.TP
+.B \-\-keys
+Print the key bindings in effect, grouped, and exit. The default binding Mod+F1 shows this in a terminal.
+.TP
+.B \-v
+Print the version. 
+.TP
+.B \-h
+Print a short help.
+.SH WINDOWS AND WORKSPACES
+A new window opens first in the tiling order, on the shown workspaces of the focused monitor. Dialogs,
+windows with a fixed size and windows matched by a rule are floating. Closing a window asks it to close;
+it is never killed.
+.PP
+Each monitor has workspaces 1 to 10 (key 0 is workspace 10). A monitor can show several at once.
+.PP
+With the mouse: drag a window bar to move a window (a tiled window shows where it would land: an edge of
+another window puts it on that side of it, near the end of the edge along the whole line, the middle swaps); double click the bar to float or tile it;
+click the cross to close it. Drag the gap between tiled windows to resize. Mod+left drag moves,
+Mod+right drag resizes, Mod+middle toggles floating.
+Mod+r gives a floating window the next of the sizes in \fBsize_presets\fR (Landscape 1920x1080, Portrait
+1080x1920 and Square 1080x1080 unless set), each a name and then a size, separated by commas. The name and,
+below it, the size given are shown for a moment in the middle of the window. It is useful, for example, to record a video of it. A size is that of the whole window, border and
+title bar included, in the screen's pixels; one that does not fit beside the panels is given a new size with its
+shape kept. A ratio such as 16:9 gives the largest window of that shape.
+.SH KEY BINDINGS
+.nf
+Shortcuts in effect (Super is the modifier key)
+
+Programs
+  Super+Return                 Open a terminal
+  Super+d                      Open the launcher
+  Super+l                      Lock the screen
+  Super+t                      Open a terminal
+  Super+w                      Open the web browser
+  Super+Home                   Open the file manager in the home folder
+  Super+F1                     Show these shortcuts
+
+Windows
+  Super+Tab                    Focus the next window
+  Super+Shift+Tab              Focus the previous window
+  Super+j                      Focus the next window
+  Super+k                      Focus the previous window
+  Super+Down                   Focus the window below
+  Super+Up                     Focus the window above
+  Super+Shift+j                Swap the window with the next one
+  Super+Shift+k                Swap the window with the previous one
+  Super+Shift+Return           Swap the window with the first one
+  Super+space                  Toggle floating for the window
+  Super+F11                    Toggle fullscreen
+  Super+F4                     Close the window
+  Super+r                      Resize the floating window to the next preset size
+  Super+Right                  Focus the window to the right
+  Super+Left                   Focus the window to the left
+  Super+Ctrl+Left              Move a floating window left
+  Super+Ctrl+Right             Move a floating window right
+  Super+Ctrl+Up                Move a floating window up
+  Super+Ctrl+Down              Move a floating window down
+  Super+Ctrl+Shift+Left        Resize a floating window left
+  Super+Ctrl+Shift+Right       Resize a floating window right
+  Super+Ctrl+Shift+Up          Resize a floating window up
+  Super+Ctrl+Shift+Down        Resize a floating window down
+  Super+left drag                Drag to move the window
+  Super+right drag               Drag to resize the window
+  Super+middle drag              Toggle floating for the window
+  Super+Shift+left drag          Drag to rearrange tiled windows
+
+Layout
+  Super+Shift+space            Toggle between tiled and floating layout
+  Super+m                      Layout: monocle
+
+Workspaces
+  Super+bracketright           Show the next workspace
+  Super+bracketleft            Show the previous workspace
+  Super+Shift+bracketright     Move the window to the next workspace
+  Super+Shift+bracketleft      Move the window to the previous workspace
+  Super+a                      Show all workspaces
+  Super+Shift+a                Put the window on all workspaces
+  Super+1                      Show workspace 1
+  Super+2                      Show workspace 2
+  Super+3                      Show workspace 3
+  Super+4                      Show workspace 4
+  Super+5                      Show workspace 5
+  Super+6                      Show workspace 6
+  Super+7                      Show workspace 7
+  Super+8                      Show workspace 8
+  Super+9                      Show workspace 9
+  Super+0                      Show workspace 10
+  Super+Ctrl+1                 Show or hide workspace 1 as well
+  Super+Ctrl+2                 Show or hide workspace 2 as well
+  Super+Ctrl+3                 Show or hide workspace 3 as well
+  Super+Ctrl+4                 Show or hide workspace 4 as well
+  Super+Ctrl+5                 Show or hide workspace 5 as well
+  Super+Ctrl+6                 Show or hide workspace 6 as well
+  Super+Ctrl+7                 Show or hide workspace 7 as well
+  Super+Ctrl+8                 Show or hide workspace 8 as well
+  Super+Ctrl+9                 Show or hide workspace 9 as well
+  Super+Ctrl+0                 Show or hide workspace 10 as well
+  Super+Shift+1                Move the window to workspace 1
+  Super+Shift+2                Move the window to workspace 2
+  Super+Shift+3                Move the window to workspace 3
+  Super+Shift+4                Move the window to workspace 4
+  Super+Shift+5                Move the window to workspace 5
+  Super+Shift+6                Move the window to workspace 6
+  Super+Shift+7                Move the window to workspace 7
+  Super+Shift+8                Move the window to workspace 8
+  Super+Shift+9                Move the window to workspace 9
+  Super+Shift+0                Move the window to workspace 10
+  Super+Ctrl+Shift+1           Add or remove workspace 1 from the window
+  Super+Ctrl+Shift+2           Add or remove workspace 2 from the window
+  Super+Ctrl+Shift+3           Add or remove workspace 3 from the window
+  Super+Ctrl+Shift+4           Add or remove workspace 4 from the window
+  Super+Ctrl+Shift+5           Add or remove workspace 5 from the window
+  Super+Ctrl+Shift+6           Add or remove workspace 6 from the window
+  Super+Ctrl+Shift+7           Add or remove workspace 7 from the window
+  Super+Ctrl+Shift+8           Add or remove workspace 8 from the window
+  Super+Ctrl+Shift+9           Add or remove workspace 9 from the window
+  Super+Ctrl+Shift+0           Add or remove workspace 10 from the window
+
+Monitors
+  Super+comma                  Focus the monitor to the left
+  Super+period                 Focus the monitor to the right
+  Super+Shift+comma            Move the window to the monitor to the left
+  Super+Shift+period           Move the window to the monitor to the right
+
+Session
+  Super+Shift+r                Reload the configuration
+  Super+Escape                 Quit
+  Ctrl+Alt+BackSpace           Quit
+  Ctrl+Alt+F1                  Switch to virtual terminal 1
+  Ctrl+Alt+F2                  Switch to virtual terminal 2
+  Ctrl+Alt+F3                  Switch to virtual terminal 3
+  Ctrl+Alt+F4                  Switch to virtual terminal 4
+  Ctrl+Alt+F5                  Switch to virtual terminal 5
+  Ctrl+Alt+F6                  Switch to virtual terminal 6
+  Ctrl+Alt+F7                  Switch to virtual terminal 7
+  Ctrl+Alt+F8                  Switch to virtual terminal 8
+  Ctrl+Alt+F9                  Switch to virtual terminal 9
+  Ctrl+Alt+F10                 Switch to virtual terminal 10
+  Ctrl+Alt+F11                 Switch to virtual terminal 11
+  Ctrl+Alt+F12                 Switch to virtual terminal 12
+.fi
+.SH CONFIGURATION
+A text file of \fIkey = value\fR lines; # starts a comment. It is read from
+.IR /etc/pac/pacland.conf ,
+then from
+.IR $XDG_CONFIG_HOME/pac/pacland.conf
+(or ~/.config/pac/pacland.conf), then from
+.I pacland.conf
+in the current folder, the later overriding the earlier. A file is used only if you (or root) own it,
+nobody else can write to it, and it is under 1 MiB. See the example file installed with the program, which documents every
+setting and the two presets (accessibility and low memory). \fBoutput\fR, \fBrule\fR, \fBstartup\fR, \fBenv\fR, \fBbind\fR,
+\fBbindl\fR (a bind that also works on the lock screen; the default volume, media and brightness keys are such binds), \fBmousebind\fR and \fBunbind\fR lines add to lists; every other setting is overwritten by the last line.
+A bad line is reported and skipped, never fatal. \fBreload\fR (or SIGHUP) applies a new file; if it has
+errors the old configuration is kept and a notification is shown.
+.PP
+\fBenv = \fINAME\fB=\fIvalue\fR sets an environment variable for the programs pacland starts and, unless
+pacland is nested, for D\-Bus and systemd user services. \fB$\fINAME\fR in the value is replaced by that variable
+and \fB$$\fR is a \fB$\fR.
+.PP
+\fBaskpass\fR (a program, \fBauto\fR or \fBnone\fR) sets \fBSSH_ASKPASS\fR and \fBSUDO_ASKPASS\fR, and, with
+\fBaskpass_in_terminal\fR, \fBSSH_ASKPASS_REQUIRE=prefer\fR. \fBssh_agent\fR (a socket, \fBauto\fR or \fBnone\fR) sets
+\fBSSH_AUTH_SOCK\fR. Both are \fBauto\fR by default, which keeps what the session already has and otherwise uses
+what is installed, pacauth\-askpass first. An \fBenv\fR line wins over them.
+.SH INTEGRATION
+Workspaces are published with ext-workspace-v1 (one group per monitor, ten workspaces, the ones in use
+listed), windows with wlr-foreign-toplevel-management, so a bar or a window list can switch and focus.
+Panels, launchers and wallpapers use wlr-layer-shell; screen lockers use ext-session-lock.
+Sandboxed clients (those that connect through a wp-security-context socket, as Flatpak does) do not see the
+protocols that capture the screen, read the clipboard, type, list windows and workspaces, change outputs or
+take over panels and the screen lock. Outputs can be switched off and on again with wlr-output-management.
+.SH FILES
+.TP
+.I /etc/pac/pacland.conf, ~/.config/pac/pacland.conf, ./pacland.conf
+Configuration.
+.SH SIGNALS
+.TP
+.B SIGHUP
+Reload the configuration.
+.TP
+.B SIGTERM, SIGINT
+Ask every window to close, wait up to two seconds, and exit.
+.SH LICENSE
+MIT.

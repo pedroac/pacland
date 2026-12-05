@@ -1,0 +1,551 @@
+# Arabic translation of pacland.
+# Copyright (C) 2026 the pacland authors
+# This file is distributed under the same license as the pacland package.
+# Machine-written: please review with a native speaker.
+msgid ""
+msgstr ""
+"Project-Id-Version: pacland 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 22:21+0000\n"
+"PO-Revision-Date: 2026-12-02 00:00+0000\n"
+"Last-Translator: machine translation, not reviewed\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#: src/actions.c:100
+msgid "No terminal found to show the shortcuts; run \"pacland --keys\""
+msgstr "لم يُعثر على طرفية لعرض الاختصارات؛ شغّل \"pacland --keys\""
+
+#: src/actions.c:147
+#, c-format
+msgid "%d×%d (made smaller to fit the screen)"
+msgstr "%d×%d (صُغّر ليلائم الشاشة)"
+
+#: src/actions.c:178
+msgid "No terminal found; set \"terminal\" in the configuration"
+msgstr "لم يُعثر على طرفية؛ عيّن \"terminal\" في الإعدادات"
+
+#: src/actions.c:184
+msgid "No launcher found; set \"launcher\" in the configuration"
+msgstr "لم يُعثر على مُشغِّل؛ عيّن \"launcher\" في الإعدادات"
+
+#: src/actions.c:190
+msgid "No browser found; set \"browser\" in the configuration"
+msgstr "لم يُعثر على متصفح؛ عيّن \"browser\" في الإعدادات"
+
+#: src/actions.c:200
+msgid "No file manager found; set \"filemanager\" in the configuration"
+msgstr "لم يُعثر على مدير ملفات؛ عيّن \"filemanager\" في الإعدادات"
+
+#: src/actions.c:206
+msgid "No screen locker found; set \"locker\" in the configuration"
+msgstr "لم يُعثر على قافل للشاشة؛ عيّن \"locker\" في الإعدادات"
+
+#: src/actions.c:218
+msgid "No way to shut down found; set \"shutdown\" in the configuration"
+msgstr "لم يُعثر على طريقة لإيقاف التشغيل؛ عيّن \"shutdown\" في الإعدادات"
+
+#: src/actions.c:224
+msgid "No way to restart found; set \"restart\" in the configuration"
+msgstr "لم يُعثر على طريقة لإعادة التشغيل؛ عيّن \"restart\" في الإعدادات"
+
+#: src/actions.c:230
+msgid ""
+"No notification history found; set \"notifications_history\" in the "
+"configuration"
+msgstr "لم يُعثر على سجل إشعارات؛ عيّن \"notifications_history\" في الإعدادات"
+
+#: src/actions.c:286
+msgid "Layout: floating windows"
+msgstr "التخطيط: نوافذ عائمة"
+
+#: src/actions.c:287
+msgid "Layout: one window at a time"
+msgstr "التخطيط: نافذة واحدة في كل مرة"
+
+#: src/actions.c:288
+msgid "Layout: tiled windows"
+msgstr "التخطيط: نوافذ مرصوفة"
+
+#: src/config.c:193
+msgid "left"
+msgstr "إلى اليسار"
+
+#: src/config.c:193
+msgid "right"
+msgstr "إلى اليمين"
+
+#: src/config.c:193
+msgid "up"
+msgstr "إلى الأعلى"
+
+#: src/config.c:193
+msgid "down"
+msgstr "إلى الأسفل"
+
+#: src/config.c:195
+msgid "tile"
+msgstr "مرصوفة"
+
+#: src/config.c:195
+msgid "floating"
+msgstr "عائمة"
+
+#: src/config.c:195
+msgid "monocle"
+msgstr "واحدة في كل مرة"
+
+#: src/config.c:195 src/config.c:1130 src/config.c:1132
+msgid "previous"
+msgstr "السابق"
+
+#: src/config.c:195
+msgid "toggle"
+msgstr "تبديل"
+
+#: src/config.c:440
+msgid "Landscape"
+msgstr "أفقي"
+
+#: src/config.c:441
+msgid "Portrait"
+msgstr "عمودي"
+
+#: src/config.c:442
+msgid "Square"
+msgstr "مربع"
+
+#: src/config.c:1115
+#, c-format
+msgid "Nothing (the key is swallowed)"
+msgstr "لا شيء (يُبتلع المفتاح)"
+
+#: src/config.c:1116
+#, c-format
+msgid "Run: %s"
+msgstr "تشغيل: %s"
+
+#: src/config.c:1117
+#, c-format
+msgid "Open a terminal"
+msgstr "فتح طرفية"
+
+#: src/config.c:1118
+#, c-format
+msgid "Open the launcher"
+msgstr "فتح المُشغِّل"
+
+#: src/config.c:1119
+#, c-format
+msgid "Open the web browser"
+msgstr "فتح متصفح الويب"
+
+#: src/config.c:1120
+#, c-format
+msgid "Open the file manager in the home folder"
+msgstr "فتح مدير الملفات في المجلد الرئيسي"
+
+#: src/config.c:1121
+#, c-format
+msgid "Lock the screen"
+msgstr "قفل الشاشة"
+
+#: src/config.c:1122
+#, c-format
+msgid "Log out"
+msgstr "تسجيل الخروج"
+
+#: src/config.c:1123
+#, c-format
+msgid "Shut down the computer"
+msgstr "إيقاف تشغيل الحاسوب"
+
+#: src/config.c:1124
+#, c-format
+msgid "Restart the computer"
+msgstr "إعادة تشغيل الحاسوب"
+
+#: src/config.c:1125
+#, c-format
+msgid "Show the notifications that went away"
+msgstr "عرض الإشعارات التي اختفت"
+
+#: src/config.c:1126
+#, c-format
+msgid "Show these shortcuts"
+msgstr "عرض هذه الاختصارات"
+
+#: src/config.c:1128
+#, c-format
+msgid "Focus the window %s"
+msgstr "تركيز النافذة %s"
+
+#: src/config.c:1128
+#, c-format
+msgid "Focus the window to the %s"
+msgstr "تركيز النافذة %s"
+
+#: src/config.c:1129
+msgid "above"
+msgstr "أعلى"
+
+#: src/config.c:1129
+msgid "below"
+msgstr "أسفل"
+
+#: src/config.c:1130
+#, c-format
+msgid "Focus the %s window"
+msgstr "تركيز النافذة %s"
+
+#: src/config.c:1130 src/config.c:1132
+msgid "next"
+msgstr "التالي"
+
+#: src/config.c:1132
+#, c-format
+msgid "Swap the window with the %s one"
+msgstr "تبديل النافذة مع %s"
+
+#: src/config.c:1133
+#, c-format
+msgid "Swap the window with the first one"
+msgstr "تبديل النافذة مع الأولى"
+
+#: src/config.c:1135
+#, c-format
+msgid "Show all workspaces"
+msgstr "عرض كل مساحات العمل"
+
+#: src/config.c:1136
+#, c-format
+msgid "Show the next workspace"
+msgstr "عرض مساحة العمل التالية"
+
+#: src/config.c:1137
+#, c-format
+msgid "Show the previous workspace"
+msgstr "عرض مساحة العمل السابقة"
+
+#: src/config.c:1138
+#, c-format
+msgid "Go back to the workspaces shown before"
+msgstr "العودة إلى مساحات العمل المعروضة سابقًا"
+
+#: src/config.c:1139
+#, c-format
+msgid "Show workspace %d"
+msgstr "عرض مساحة العمل %d"
+
+#: src/config.c:1141
+#, c-format
+msgid "Show or hide workspace %d as well"
+msgstr "عرض مساحة العمل %d أو إخفاؤها أيضًا"
+
+#: src/config.c:1143
+#, c-format
+msgid "Put the window on all workspaces"
+msgstr "وضع النافذة على كل مساحات العمل"
+
+#: src/config.c:1144
+#, c-format
+msgid "Move the window to the next workspace"
+msgstr "نقل النافذة إلى مساحة العمل التالية"
+
+#: src/config.c:1145
+#, c-format
+msgid "Move the window to the previous workspace"
+msgstr "نقل النافذة إلى مساحة العمل السابقة"
+
+#: src/config.c:1146
+#, c-format
+msgid "Move the window to workspace %d"
+msgstr "نقل النافذة إلى مساحة العمل %d"
+
+#: src/config.c:1148
+#, c-format
+msgid "Add or remove workspace %d from the window"
+msgstr "إضافة مساحة العمل %d إلى النافذة أو إزالتها منها"
+
+#: src/config.c:1149
+#, c-format
+msgid "Close the window"
+msgstr "إغلاق النافذة"
+
+#: src/config.c:1151
+#, c-format
+msgid "Back to the previous layout"
+msgstr "الرجوع إلى التخطيط السابق"
+
+#: src/config.c:1152
+#, c-format
+msgid "Toggle between tiled and floating layout"
+msgstr "التبديل بين التخطيط المرصوف والعائم"
+
+#: src/config.c:1153
+#, c-format
+msgid "Layout: %s"
+msgstr "التخطيط: %s"
+
+#: src/config.c:1155
+#, c-format
+msgid "Toggle floating for the window"
+msgstr "تبديل العوم للنافذة"
+
+#: src/config.c:1156
+#, c-format
+msgid "Toggle fullscreen"
+msgstr "تبديل ملء الشاشة"
+
+#: src/config.c:1157
+#, c-format
+msgid "Resize the floating window to the next preset size"
+msgstr "تغيير حجم النافذة العائمة إلى الحجم المحدد التالي"
+
+#: src/config.c:1158
+#, c-format
+msgid "Move the window %s"
+msgstr "نقل النافذة %s"
+
+#: src/config.c:1159
+#, c-format
+msgid "Resize the window %s"
+msgstr "تغيير حجم النافذة %s"
+
+#: src/config.c:1160
+#, c-format
+msgid "Focus the monitor to the %s"
+msgstr "تركيز الشاشة %s"
+
+#: src/config.c:1161
+#, c-format
+msgid "Move the window to the monitor to the %s"
+msgstr "نقل النافذة إلى الشاشة %s"
+
+#: src/config.c:1162
+#, c-format
+msgid "Reload the configuration"
+msgstr "إعادة تحميل الإعدادات"
+
+#: src/config.c:1163
+#, c-format
+msgid "Quit"
+msgstr "إنهاء"
+
+#: src/config.c:1164
+#, c-format
+msgid "Switch to virtual terminal %d"
+msgstr "التبديل إلى الطرفية الافتراضية %d"
+
+#: src/config.c:1165
+#, c-format
+msgid "Send the key: %s"
+msgstr "إرسال المفتاح: %s"
+
+#: src/config.c:1166
+#, c-format
+msgid "Magnifier: %s"
+msgstr "العدسة: %s"
+
+#: src/config.c:1166
+msgid "zoom in"
+msgstr "تكبير"
+
+#: src/config.c:1166
+msgid "zoom out"
+msgstr "تصغير"
+
+#: src/config.c:1166
+msgid "off"
+msgstr "إيقاف"
+
+#: src/config.c:1167
+#, c-format
+msgid "Drag to move the window"
+msgstr "اسحب لنقل النافذة"
+
+#: src/config.c:1168
+#, c-format
+msgid "Drag to resize the window"
+msgstr "اسحب لتغيير حجم النافذة"
+
+#: src/config.c:1169
+#, c-format
+msgid "Drag to rearrange tiled windows"
+msgstr "اسحب لإعادة ترتيب النوافذ المرصوفة"
+
+#: src/config.c:1175 src/config.c:1211
+msgid "Hardware keys"
+msgstr "مفاتيح العتاد"
+
+#: src/config.c:1177 src/config.c:1211
+msgid "Programs"
+msgstr "البرامج"
+
+#: src/config.c:1180 src/config.c:1211
+msgid "Windows"
+msgstr "النوافذ"
+
+#: src/config.c:1181 src/config.c:1211
+msgid "Layout"
+msgstr "التخطيط"
+
+#: src/config.c:1183 src/config.c:1211
+msgid "Workspaces"
+msgstr "مساحات العمل"
+
+#: src/config.c:1184 src/config.c:1211
+msgid "Monitors"
+msgstr "الشاشات"
+
+#: src/config.c:1185 src/config.c:1211
+msgid "Session"
+msgstr "الجلسة"
+
+#: src/config.c:1212
+#, c-format
+msgid "Shortcuts in effect (%s is the modifier key)\n"
+msgstr "الاختصارات السارية (%s هو مفتاح التعديل)\n"
+
+#: src/input.c:1327
+msgid "Invalid xkb settings; using the default keyboard layout"
+msgstr "إعدادات xkb غير صالحة؛ يُستخدم تخطيط لوحة المفاتيح الافتراضي"
+
+#: src/main.c:20
+msgid ""
+"Usage: pacland [options]\n"
+"  -c, --config FILE   read only FILE as the configuration\n"
+"  -m MOD              the modifier key: super, alt, ctrl or shift\n"
+"  -s COMMAND          also run COMMAND at startup (it gets SIGTERM at exit)\n"
+"  -t, --check         check the configuration, print every problem and exit\n"
+"      --config-path   print the configuration files looked for, and which "
+"exist, and exit\n"
+"      --keys          print the key bindings in effect and exit\n"
+"  -v                  print the version\n"
+"  -h                  this help\n"
+msgstr ""
+"الاستخدام: pacland [خيارات]\n"
+"  -c, --config ملف    يقرأ الملف وحده كإعدادات\n"
+"  -m MOD              مفتاح التعديل: super أو alt أو ctrl أو shift\n"
+"  -s أمر              يشغّل الأمر أيضًا عند البدء (يتلقى SIGTERM عند الخروج)\n"
+"  -t, --check         يفحص الإعدادات ويطبع كل مشكلة ويخرج\n"
+"      --config-path   يطبع ملفات الإعدادات التي بُحث عنها وأيها موجود ويخرج\n"
+"      --keys          يطبع اختصارات لوحة المفاتيح السارية ويخرج\n"
+"  -v                  يطبع الإصدار\n"
+"  -h                  هذه المساعدة\n"
+
+#: src/main.c:33 src/main.c:34 src/main.c:35
+msgid "error"
+msgstr "خطأ"
+
+#: src/main.c:33 src/main.c:34 src/main.c:35
+msgid "warning"
+msgstr "تحذير"
+
+#: src/main.c:40 src/main.c:46
+msgid "found"
+msgstr "موجود"
+
+#: src/main.c:40 src/main.c:46
+msgid "missing"
+msgstr "مفقود"
+
+#: src/main.c:75
+#, c-format
+msgid "pacland: -m needs super, alt, ctrl or shift\n"
+msgstr "pacland: يحتاج -m إلى super أو alt أو ctrl أو shift\n"
+
+#: src/main.c:104
+#, c-format
+msgid ""
+"pacland: running inside another Wayland session: using Alt as the modifier "
+"(set mod or use -m to change)\n"
+msgstr ""
+"pacland: يعمل داخل جلسة Wayland أخرى: يُستخدم Alt كمفتاح تعديل (عيّن mod أو "
+"استخدم -m للتغيير)\n"
+
+#: src/main.c:107
+#, c-format
+msgid "pacland: cannot use the language \"%s\"\n"
+msgstr "pacland: تعذّر استخدام اللغة \"%s\"\n"
+
+#: src/output.c:122
+msgid "The magnifier does not work on a rotated monitor"
+msgstr "العدسة لا تعمل على شاشة مُدارة"
+
+#: src/output.c:138
+msgid "Magnifier off"
+msgstr "العدسة متوقفة"
+
+#: src/output.c:139
+#, c-format
+msgid "Magnifier: %.1f times"
+msgstr "العدسة: %.1f مرة"
+
+#: src/server.c:213
+msgid "pacland: reload failed, keeping the old configuration"
+msgstr "pacland: فشلت إعادة التحميل، يُبقى على الإعدادات القديمة"
+
+#: src/server.c:220
+msgid "pacland: configuration"
+msgstr "pacland: الإعدادات"
+
+#: src/server.c:221
+msgid "Configuration reloaded"
+msgstr "أُعيد تحميل الإعدادات"
+
+#: src/server.c:468
+msgid "pacland: configuration problems"
+msgstr "pacland: مشكلات في الإعدادات"
+
+#: pacommon/src/config_file.c:83
+#, c-format
+msgid "%s: %s: cannot be read: %s\n"
+msgstr "%s: %s: تعذّرت قراءته: %s\n"
+
+#: pacommon/src/config_file.c:88
+msgid "not a regular file"
+msgstr "ليس ملفًا عاديًا"
+
+#: pacommon/src/config_file.c:89
+msgid "too large"
+msgstr "كبير جدًا"
+
+#: pacommon/src/config_file.c:92
+msgid "cannot be read"
+msgstr "لا يمكن قراءته"
+
+#: pacommon/src/config_file.c:93
+#, c-format
+msgid "%s: %s: %s, ignored\n"
+msgstr "%s: %s: %s، تم تجاهله\n"
+
+#: pacommon/src/config_file.c:105
+#, c-format
+msgid "%s: %s:%d: line too long, ignored\n"
+msgstr "%s: %s:%d: السطر طويل جدًا، تم تجاهله\n"
+
+#: pacommon/src/config_file.c:106
+#, c-format
+msgid "%s: %s:%d: line has a NUL byte, ignored\n"
+msgstr "%s: %s:%d: السطر يحتوي على بايت NUL، تم تجاهله\n"
+
+#: pacommon/src/config_file.c:118
+#, c-format
+msgid "%s: %s:%d: expected \"key = value\"\n"
+msgstr "%s: %s:%d: المتوقع \"مفتاح = قيمة\"\n"
+
+#: pacommon/src/config_file.c:126
+#, c-format
+msgid "%s: %s:%d: ignoring \"%s = %s\"\n"
+msgstr "%s: %s:%d: تم تجاهل \"%s = %s\"\n"
+
+#: pacommon/src/config_file.c:132
+#, c-format
+msgid "%s: %s: too large, the rest is ignored\n"
+msgstr "%s: %s: كبير جدًا، يُتجاهل الباقي\n"

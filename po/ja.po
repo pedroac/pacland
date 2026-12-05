@@ -1,0 +1,557 @@
+# Japanese translation of pacland.
+# Copyright (C) 2026 the pacland authors
+# This file is distributed under the same license as the pacland package.
+# Machine-written: please review with a native speaker.
+msgid ""
+msgstr ""
+"Project-Id-Version: pacland 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 22:21+0000\n"
+"PO-Revision-Date: 2026-12-02 00:00+0000\n"
+"Last-Translator: machine translation, not reviewed\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/actions.c:100
+msgid "No terminal found to show the shortcuts; run \"pacland --keys\""
+msgstr ""
+"ショートカットを表示するターミナルが見つかりません。\"pacland --keys\" を実行"
+"してください"
+
+#: src/actions.c:147
+#, c-format
+msgid "%d×%d (made smaller to fit the screen)"
+msgstr "%d×%d（画面に収まるように縮小）"
+
+#: src/actions.c:178
+msgid "No terminal found; set \"terminal\" in the configuration"
+msgstr "ターミナルが見つかりません。設定で \"terminal\" を指定してください"
+
+#: src/actions.c:184
+msgid "No launcher found; set \"launcher\" in the configuration"
+msgstr "ランチャーが見つかりません。設定で \"launcher\" を指定してください"
+
+#: src/actions.c:190
+msgid "No browser found; set \"browser\" in the configuration"
+msgstr "ブラウザが見つかりません。設定で \"browser\" を指定してください"
+
+#: src/actions.c:200
+msgid "No file manager found; set \"filemanager\" in the configuration"
+msgstr ""
+"ファイルマネージャーが見つかりません。設定で \"filemanager\" を指定してくださ"
+"い"
+
+#: src/actions.c:206
+msgid "No screen locker found; set \"locker\" in the configuration"
+msgstr "画面ロックが見つかりません。設定で \"locker\" を指定してください"
+
+#: src/actions.c:218
+msgid "No way to shut down found; set \"shutdown\" in the configuration"
+msgstr ""
+"シャットダウンの方法が見つかりません。設定で \"shutdown\" を指定してください"
+
+#: src/actions.c:224
+msgid "No way to restart found; set \"restart\" in the configuration"
+msgstr "再起動の方法が見つかりません。設定で \"restart\" を指定してください"
+
+#: src/actions.c:230
+msgid ""
+"No notification history found; set \"notifications_history\" in the "
+"configuration"
+msgstr ""
+"通知履歴が見つかりません。設定で \"notifications_history\" を指定してください"
+
+#: src/actions.c:286
+msgid "Layout: floating windows"
+msgstr "レイアウト: フローティングウィンドウ"
+
+#: src/actions.c:287
+msgid "Layout: one window at a time"
+msgstr "レイアウト: 一度に 1 つのウィンドウ"
+
+#: src/actions.c:288
+msgid "Layout: tiled windows"
+msgstr "レイアウト: タイル状のウィンドウ"
+
+#: src/config.c:193
+msgid "left"
+msgstr "左"
+
+#: src/config.c:193
+msgid "right"
+msgstr "右"
+
+#: src/config.c:193
+msgid "up"
+msgstr "上"
+
+#: src/config.c:193
+msgid "down"
+msgstr "下"
+
+#: src/config.c:195
+msgid "tile"
+msgstr "タイル"
+
+#: src/config.c:195
+msgid "floating"
+msgstr "フローティング"
+
+#: src/config.c:195
+msgid "monocle"
+msgstr "1 つずつ"
+
+#: src/config.c:195 src/config.c:1130 src/config.c:1132
+msgid "previous"
+msgstr "前"
+
+#: src/config.c:195
+msgid "toggle"
+msgstr "切り替え"
+
+#: src/config.c:440
+msgid "Landscape"
+msgstr "横長"
+
+#: src/config.c:441
+msgid "Portrait"
+msgstr "縦長"
+
+#: src/config.c:442
+msgid "Square"
+msgstr "正方形"
+
+#: src/config.c:1115
+#, c-format
+msgid "Nothing (the key is swallowed)"
+msgstr "何もしない（キーは無効）"
+
+#: src/config.c:1116
+#, c-format
+msgid "Run: %s"
+msgstr "実行: %s"
+
+#: src/config.c:1117
+#, c-format
+msgid "Open a terminal"
+msgstr "ターミナルを開く"
+
+#: src/config.c:1118
+#, c-format
+msgid "Open the launcher"
+msgstr "ランチャーを開く"
+
+#: src/config.c:1119
+#, c-format
+msgid "Open the web browser"
+msgstr "ウェブブラウザを開く"
+
+#: src/config.c:1120
+#, c-format
+msgid "Open the file manager in the home folder"
+msgstr "ホームフォルダでファイルマネージャーを開く"
+
+#: src/config.c:1121
+#, c-format
+msgid "Lock the screen"
+msgstr "画面をロックします"
+
+#: src/config.c:1122
+#, c-format
+msgid "Log out"
+msgstr "ログアウト"
+
+#: src/config.c:1123
+#, c-format
+msgid "Shut down the computer"
+msgstr "コンピューターをシャットダウン"
+
+#: src/config.c:1124
+#, c-format
+msgid "Restart the computer"
+msgstr "コンピューターを再起動"
+
+#: src/config.c:1125
+#, c-format
+msgid "Show the notifications that went away"
+msgstr "消えた通知を表示"
+
+#: src/config.c:1126
+#, c-format
+msgid "Show these shortcuts"
+msgstr "これらのショートカットを表示"
+
+#: src/config.c:1128
+#, c-format
+msgid "Focus the window %s"
+msgstr "%sのウィンドウにフォーカス"
+
+#: src/config.c:1128
+#, c-format
+msgid "Focus the window to the %s"
+msgstr "%sのウィンドウにフォーカス"
+
+#: src/config.c:1129
+msgid "above"
+msgstr "上"
+
+#: src/config.c:1129
+msgid "below"
+msgstr "下"
+
+#: src/config.c:1130
+#, c-format
+msgid "Focus the %s window"
+msgstr "%sのウィンドウにフォーカス"
+
+#: src/config.c:1130 src/config.c:1132
+msgid "next"
+msgstr "次"
+
+#: src/config.c:1132
+#, c-format
+msgid "Swap the window with the %s one"
+msgstr "ウィンドウを%sのものと入れ替え"
+
+#: src/config.c:1133
+#, c-format
+msgid "Swap the window with the first one"
+msgstr "ウィンドウを最初のものと入れ替え"
+
+#: src/config.c:1135
+#, c-format
+msgid "Show all workspaces"
+msgstr "すべてのワークスペースを表示"
+
+#: src/config.c:1136
+#, c-format
+msgid "Show the next workspace"
+msgstr "次のワークスペースを表示"
+
+#: src/config.c:1137
+#, c-format
+msgid "Show the previous workspace"
+msgstr "前のワークスペースを表示"
+
+#: src/config.c:1138
+#, c-format
+msgid "Go back to the workspaces shown before"
+msgstr "前に表示していたワークスペースに戻る"
+
+#: src/config.c:1139
+#, c-format
+msgid "Show workspace %d"
+msgstr "ワークスペース %d を表示"
+
+#: src/config.c:1141
+#, c-format
+msgid "Show or hide workspace %d as well"
+msgstr "ワークスペース %d も表示または非表示"
+
+#: src/config.c:1143
+#, c-format
+msgid "Put the window on all workspaces"
+msgstr "ウィンドウをすべてのワークスペースに置く"
+
+#: src/config.c:1144
+#, c-format
+msgid "Move the window to the next workspace"
+msgstr "ウィンドウを次のワークスペースへ移動"
+
+#: src/config.c:1145
+#, c-format
+msgid "Move the window to the previous workspace"
+msgstr "ウィンドウを前のワークスペースへ移動"
+
+#: src/config.c:1146
+#, c-format
+msgid "Move the window to workspace %d"
+msgstr "ウィンドウをワークスペース %d へ移動"
+
+#: src/config.c:1148
+#, c-format
+msgid "Add or remove workspace %d from the window"
+msgstr "ウィンドウにワークスペース %d を追加または削除"
+
+#: src/config.c:1149
+#, c-format
+msgid "Close the window"
+msgstr "ウィンドウを閉じる"
+
+#: src/config.c:1151
+#, c-format
+msgid "Back to the previous layout"
+msgstr "前のレイアウトに戻る"
+
+#: src/config.c:1152
+#, c-format
+msgid "Toggle between tiled and floating layout"
+msgstr "タイルとフローティングのレイアウトを切り替え"
+
+#: src/config.c:1153
+#, c-format
+msgid "Layout: %s"
+msgstr "レイアウト: %s"
+
+#: src/config.c:1155
+#, c-format
+msgid "Toggle floating for the window"
+msgstr "ウィンドウのフローティングを切り替え"
+
+#: src/config.c:1156
+#, c-format
+msgid "Toggle fullscreen"
+msgstr "全画面を切り替え"
+
+#: src/config.c:1157
+#, c-format
+msgid "Resize the floating window to the next preset size"
+msgstr "フローティングウィンドウを次の既定サイズに変更"
+
+#: src/config.c:1158
+#, c-format
+msgid "Move the window %s"
+msgstr "ウィンドウを%sへ移動"
+
+#: src/config.c:1159
+#, c-format
+msgid "Resize the window %s"
+msgstr "ウィンドウの大きさを%sに変更"
+
+#: src/config.c:1160
+#, c-format
+msgid "Focus the monitor to the %s"
+msgstr "%sのモニターにフォーカス"
+
+#: src/config.c:1161
+#, c-format
+msgid "Move the window to the monitor to the %s"
+msgstr "ウィンドウを%sのモニターへ移動"
+
+#: src/config.c:1162
+#, c-format
+msgid "Reload the configuration"
+msgstr "設定を再読み込み"
+
+#: src/config.c:1163
+#, c-format
+msgid "Quit"
+msgstr "終了"
+
+#: src/config.c:1164
+#, c-format
+msgid "Switch to virtual terminal %d"
+msgstr "仮想端末 %d に切り替え"
+
+#: src/config.c:1165
+#, c-format
+msgid "Send the key: %s"
+msgstr "キーを送信: %s"
+
+#: src/config.c:1166
+#, c-format
+msgid "Magnifier: %s"
+msgstr "拡大鏡: %s"
+
+#: src/config.c:1166
+msgid "zoom in"
+msgstr "拡大"
+
+#: src/config.c:1166
+msgid "zoom out"
+msgstr "縮小"
+
+#: src/config.c:1166
+msgid "off"
+msgstr "オフ"
+
+#: src/config.c:1167
+#, c-format
+msgid "Drag to move the window"
+msgstr "ドラッグしてウィンドウを移動"
+
+#: src/config.c:1168
+#, c-format
+msgid "Drag to resize the window"
+msgstr "ドラッグしてウィンドウの大きさを変更"
+
+#: src/config.c:1169
+#, c-format
+msgid "Drag to rearrange tiled windows"
+msgstr "ドラッグしてタイルのウィンドウを並べ替え"
+
+#: src/config.c:1175 src/config.c:1211
+msgid "Hardware keys"
+msgstr "ハードウェアキー"
+
+#: src/config.c:1177 src/config.c:1211
+msgid "Programs"
+msgstr "プログラム"
+
+#: src/config.c:1180 src/config.c:1211
+msgid "Windows"
+msgstr "ウィンドウ"
+
+#: src/config.c:1181 src/config.c:1211
+msgid "Layout"
+msgstr "レイアウト"
+
+#: src/config.c:1183 src/config.c:1211
+msgid "Workspaces"
+msgstr "ワークスペース"
+
+#: src/config.c:1184 src/config.c:1211
+msgid "Monitors"
+msgstr "モニター"
+
+#: src/config.c:1185 src/config.c:1211
+msgid "Session"
+msgstr "セッション"
+
+#: src/config.c:1212
+#, c-format
+msgid "Shortcuts in effect (%s is the modifier key)\n"
+msgstr "有効なショートカット（%s は修飾キー）\n"
+
+#: src/input.c:1327
+msgid "Invalid xkb settings; using the default keyboard layout"
+msgstr "xkb の設定が無効です。既定のキーボード配列を使用します"
+
+#: src/main.c:20
+msgid ""
+"Usage: pacland [options]\n"
+"  -c, --config FILE   read only FILE as the configuration\n"
+"  -m MOD              the modifier key: super, alt, ctrl or shift\n"
+"  -s COMMAND          also run COMMAND at startup (it gets SIGTERM at exit)\n"
+"  -t, --check         check the configuration, print every problem and exit\n"
+"      --config-path   print the configuration files looked for, and which "
+"exist, and exit\n"
+"      --keys          print the key bindings in effect and exit\n"
+"  -v                  print the version\n"
+"  -h                  this help\n"
+msgstr ""
+"使い方: pacland [オプション]\n"
+"  -c, --config ファイル  ファイルだけを設定として読み込む\n"
+"  -m MOD              修飾キー: super, alt, ctrl または shift\n"
+"  -s コマンド         起動時にコマンドも実行する（終了時に SIGTERM を受け取"
+"る）\n"
+"  -t, --check         設定を確認し、問題をすべて表示して終了\n"
+"      --config-path   探した設定ファイルと存在するものを表示して終了\n"
+"      --keys          有効なキー割り当てを表示して終了\n"
+"  -v                  バージョンを表示\n"
+"  -h                  このヘルプ\n"
+
+#: src/main.c:33 src/main.c:34 src/main.c:35
+msgid "error"
+msgstr "エラー"
+
+#: src/main.c:33 src/main.c:34 src/main.c:35
+msgid "warning"
+msgstr "警告"
+
+#: src/main.c:40 src/main.c:46
+msgid "found"
+msgstr "見つかりました"
+
+#: src/main.c:40 src/main.c:46
+msgid "missing"
+msgstr "見つかりません"
+
+#: src/main.c:75
+#, c-format
+msgid "pacland: -m needs super, alt, ctrl or shift\n"
+msgstr "pacland: -m には super、alt、ctrl または shift が必要です\n"
+
+#: src/main.c:104
+#, c-format
+msgid ""
+"pacland: running inside another Wayland session: using Alt as the modifier "
+"(set mod or use -m to change)\n"
+msgstr ""
+"pacland: 別の Wayland セッション内で実行中: 修飾キーに Alt を使用します（変更"
+"するには mod を設定するか -m を使用）\n"
+
+#: src/main.c:107
+#, c-format
+msgid "pacland: cannot use the language \"%s\"\n"
+msgstr "pacland: 言語 \"%s\" は使用できません\n"
+
+#: src/output.c:122
+msgid "The magnifier does not work on a rotated monitor"
+msgstr "回転したモニターでは拡大鏡は動作しません"
+
+#: src/output.c:138
+msgid "Magnifier off"
+msgstr "拡大鏡オフ"
+
+#: src/output.c:139
+#, c-format
+msgid "Magnifier: %.1f times"
+msgstr "拡大鏡: %.1f 倍"
+
+#: src/server.c:213
+msgid "pacland: reload failed, keeping the old configuration"
+msgstr "pacland: 再読み込みに失敗しました。以前の設定を維持します"
+
+#: src/server.c:220
+msgid "pacland: configuration"
+msgstr "pacland: 設定"
+
+#: src/server.c:221
+msgid "Configuration reloaded"
+msgstr "設定を再読み込みしました"
+
+#: src/server.c:468
+msgid "pacland: configuration problems"
+msgstr "pacland: 設定の問題"
+
+#: pacommon/src/config_file.c:83
+#, c-format
+msgid "%s: %s: cannot be read: %s\n"
+msgstr "%s: %s: 読み取れません: %s\n"
+
+#: pacommon/src/config_file.c:88
+msgid "not a regular file"
+msgstr "通常のファイルではありません"
+
+#: pacommon/src/config_file.c:89
+msgid "too large"
+msgstr "大きすぎます"
+
+#: pacommon/src/config_file.c:92
+msgid "cannot be read"
+msgstr "読み取れません"
+
+#: pacommon/src/config_file.c:93
+#, c-format
+msgid "%s: %s: %s, ignored\n"
+msgstr "%s: %s: %s、無視しました\n"
+
+#: pacommon/src/config_file.c:105
+#, c-format
+msgid "%s: %s:%d: line too long, ignored\n"
+msgstr "%s: %s:%d: 行が長すぎるため無視しました\n"
+
+#: pacommon/src/config_file.c:106
+#, c-format
+msgid "%s: %s:%d: line has a NUL byte, ignored\n"
+msgstr "%s: %s:%d: 行に NUL バイトがあるため無視しました\n"
+
+#: pacommon/src/config_file.c:118
+#, c-format
+msgid "%s: %s:%d: expected \"key = value\"\n"
+msgstr "%s: %s:%d: \"キー = 値\" が必要です\n"
+
+#: pacommon/src/config_file.c:126
+#, c-format
+msgid "%s: %s:%d: ignoring \"%s = %s\"\n"
+msgstr "%s: %s:%d: \"%s = %s\" を無視しました\n"
+
+#: pacommon/src/config_file.c:132
+#, c-format
+msgid "%s: %s: too large, the rest is ignored\n"
+msgstr "%s: %s: 大きすぎます。残りは無視されます\n"
